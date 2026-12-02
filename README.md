@@ -1,8 +1,6 @@
 # RadioCherry
 Radio Cherry — Immersive Internet Radio &amp; Audio Visualizer
 
-Radio Cherry 3.4.1
-
 Your music. Your universe. An entirely different way to experience internet radio.
 
 Meet Radio Cherry — an immersive internet radio experience for Android mobile devices and Android TV.
