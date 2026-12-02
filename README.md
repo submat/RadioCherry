@@ -49,4 +49,4 @@ Download the APK attached to this release:
 
 Install it on your compatible Android device and experience Radio Cherry.
 
-Radio Cherry — Listen Beyond the Ordinary. 🍒
+Radio Cherry — Listen Beyond the Ordinary. 
