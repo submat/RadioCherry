@@ -1,0 +1,2216 @@
+[
+ {
+  "id": "groove-salad",
+  "name": "Groove Salad",
+  "url": "https://ice5.somafm.com/groovesalad-128-mp3",
+  "fallback": "https://ice.somafm.com/groovesalad"
+ },
+ {
+  "id": "lush",
+  "name": "Lush",
+  "url": "https://ice5.somafm.com/lush-128-mp3",
+  "fallback": "https://ice.somafm.com/lush"
+ },
+ {
+  "id": "indie-pop",
+  "name": "Indie Pop Rocks!",
+  "url": "https://ice5.somafm.com/indiepop-128-mp3",
+  "fallback": "https://ice.somafm.com/indiepop"
+ },
+ {
+  "id": "underground-80s",
+  "name": "Underground 80s",
+  "url": "https://ice5.somafm.com/u80s-128-mp3",
+  "fallback": "https://ice.somafm.com/u80s"
+ },
+ {
+  "id": "left-coast-70s",
+  "name": "Left Coast 70s",
+  "url": "https://ice5.somafm.com/seventies-128-mp3",
+  "fallback": "https://ice.somafm.com/seventies"
+ },
+ {
+  "id": "folk-forward",
+  "name": "Folk Forward",
+  "url": "https://ice5.somafm.com/folkfwd-128-mp3",
+  "fallback": "https://ice.somafm.com/folkfwd"
+ },
+ {
+  "id": "drone-zone",
+  "name": "Drone Zone",
+  "url": "https://ice5.somafm.com/dronezone-128-mp3",
+  "fallback": "https://ice.somafm.com/dronezone"
+ },
+ {
+  "id": "secret-agent",
+  "name": "Secret Agent",
+  "url": "https://ice5.somafm.com/secretagent-128-mp3",
+  "fallback": "https://ice.somafm.com/secretagent"
+ },
+ {
+  "id": "mission-control",
+  "name": "Mission Control",
+  "url": "https://ice5.somafm.com/missioncontrol-128-mp3",
+  "fallback": "https://ice.somafm.com/missioncontrol"
+ },
+ {
+  "id": "space-station",
+  "name": "Space Station Soma",
+  "url": "https://ice5.somafm.com/spacestation-128-mp3",
+  "fallback": "https://ice.somafm.com/spacestation"
+ },
+ {
+  "id": "beat-blender",
+  "name": "Beat Blender",
+  "url": "https://ice5.somafm.com/beatblender-128-mp3",
+  "fallback": "https://ice.somafm.com/beatblender"
+ },
+ {
+  "id": "poptron",
+  "name": "PopTron",
+  "url": "https://ice5.somafm.com/poptron-128-mp3",
+  "fallback": "https://ice.somafm.com/poptron"
+ },
+ {
+  "id": "sonic-universe",
+  "name": "Sonic Universe",
+  "url": "https://ice5.somafm.com/sonicuniverse-128-mp3",
+  "fallback": "https://ice.somafm.com/sonicuniverse"
+ },
+ {
+  "id": "suburbs-of-goa",
+  "name": "Suburbs of Goa",
+  "url": "https://ice5.somafm.com/suburbsofgoa-128-mp3",
+  "fallback": "https://ice.somafm.com/suburbsofgoa"
+ },
+ {
+  "id": "defcon",
+  "name": "DEF CON Radio",
+  "url": "https://ice5.somafm.com/defcon-128-mp3",
+  "fallback": "https://ice.somafm.com/defcon"
+ },
+ {
+  "id": "radio-paradise-main",
+  "name": "Radio Paradise · Main Mix",
+  "url": "https://stream.radioparadise.com/mp3-128",
+  "fallback": null
+ },
+ {
+  "id": "radio-paradise-mellow",
+  "name": "Radio Paradise · Mellow Mix",
+  "url": "https://stream.radioparadise.com/mellow-128",
+  "fallback": null
+ },
+ {
+  "id": "radio-paradise-rock",
+  "name": "Radio Paradise · Rock Mix",
+  "url": "https://stream.radioparadise.com/rock-128",
+  "fallback": null
+ },
+ {
+  "id": "radio-paradise-global",
+  "name": "Radio Paradise · Global Mix",
+  "url": "https://stream.radioparadise.com/eclectic-128",
+  "fallback": null
+ },
+ {
+  "id": "kexp",
+  "name": "KEXP 90.3",
+  "url": "https://kexp.streamguys1.com/kexp160.aac",
+  "fallback": "https://kexp.streamguys1.com/kexp64.aac"
+ },
+ {
+  "id": "swiss-classic",
+  "name": "Radio Swiss Classic",
+  "url": "https://stream.srg-ssr.ch/srgssr/rsc_de/mp3/128",
+  "fallback": null
+ },
+ {
+  "id": "wcrb",
+  "name": "WCRB Classical",
+  "url": "https://wgbh-live.streamguys1.com/classical-hi/",
+  "fallback": null
+ },
+ {
+  "id": "kusc",
+  "name": "Classical KUSC",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KUSCMP128.mp3",
+  "fallback": null
+ },
+ {
+  "id": "air-raagam",
+  "name": "AIR Raagam",
+  "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudioragam/hlspbaudioragam64kbps.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "import-9128",
+  "name": "9128",
+  "url": "https://streams.radio.co/s0aa1e6f4a/listen",
+  "fallback": null
+ },
+ {
+  "id": "import-a-m-ambient",
+  "name": "a.m. Ambient",
+  "url": "http://radio.stereoscenic.com/ama-h",
+  "fallback": null
+ },
+ {
+  "id": "import-ambient-sleeping-pill",
+  "name": "Ambient Sleeping Pill",
+  "url": "http://radio.stereoscenic.com/asp-h",
+  "fallback": null
+ },
+ {
+  "id": "import-ambient-fm",
+  "name": "Ambient.FM",
+  "url": "https://phoebe.streamerr.co:4140/ambient.mp3",
+  "fallback": null
+ },
+ {
+  "id": "import-ambinature-radio",
+  "name": "Ambinature Radio",
+  "url": "https://nature-rex.radioca.st/stream",
+  "fallback": null
+ },
+ {
+  "id": "import-birdsong-fm",
+  "name": "Birdsong FM",
+  "url": "https://a1.radio.co/s5c5da6a36/listen",
+  "fallback": null
+ },
+ {
+  "id": "import-cafe-del-mar",
+  "name": "Cafe Del Mar",
+  "url": "https://streams.radio.co/se1a320b47/listen",
+  "fallback": null
+ },
+ {
+  "id": "import-chilltraxx",
+  "name": "ChillTraxx",
+  "url": "https://streamssleu.chilltrax.com/stream",
+  "fallback": null
+ },
+ {
+  "id": "import-coderadio",
+  "name": "CodeRadio",
+  "url": "https://coderadio-admin-v2.freecodecamp.org/listen/coderadio/radio.mp3",
+  "fallback": null
+ },
+ {
+  "id": "import-dark-ambient-radio",
+  "name": "Dark Ambient Radio",
+  "url": "http://s3.viastreaming.net:8835/",
+  "fallback": null
+ },
+ {
+  "id": "import-dinamo-fm-sleep",
+  "name": "Dinamo.FM - Sleep",
+  "url": "http://channels.dinamo.fm/sleep-mp3",
+  "fallback": null
+ },
+ {
+  "id": "import-echoes-of-bluemars-bluemars",
+  "name": "Echoes of Bluemars - Bluemars",
+  "url": "http://streams.echoesofbluemars.org:8000/bluemars",
+  "fallback": null
+ },
+ {
+  "id": "import-echoes-of-bluemars-cryosleep",
+  "name": "Echoes of Bluemars - Cryosleep",
+  "url": "http://streams.echoesofbluemars.org:8000/cryosleep",
+  "fallback": null
+ },
+ {
+  "id": "import-echoes-of-bluemars-voices-from-within",
+  "name": "Echoes of Bluemars - Voices From Within",
+  "url": "http://streams.echoesofbluemars.org:8000/voicesfromwithin",
+  "fallback": null
+ },
+ {
+  "id": "import-fluid-radio",
+  "name": "Fluid Radio",
+  "url": "http://uk4-vn.webcast-server.net:9270/",
+  "fallback": null
+ },
+ {
+  "id": "import-the-kyoto-connection",
+  "name": "The Kyoto Connection",
+  "url": "https://server.laradio.online:59009/live",
+  "fallback": null
+ },
+ {
+  "id": "import-lofi-radio",
+  "name": "Lofi Radio",
+  "url": "https://boxradio-edge-00.streamafrica.net/lofi",
+  "fallback": null
+ },
+ {
+  "id": "import-moon-phase-radio-ambient",
+  "name": "Moon Phase Radio - Ambient",
+  "url": "https://cp12.serverse.com/proxy/moonphase/stream",
+  "fallback": null
+ },
+ {
+  "id": "import-moss-garden",
+  "name": "Moss Garden",
+  "url": "https://radio.moss.garden/listen/moss_garden/radio.mp3",
+  "fallback": null
+ },
+ {
+  "id": "import-mountain-chill",
+  "name": "Mountain Chill",
+  "url": "https://mountain-chill.radiocult.fm/stream",
+  "fallback": null
+ },
+ {
+  "id": "import-nordic-lodge",
+  "name": "Nordic Lodge",
+  "url": "http://radio.streemlion.com:1160/stream",
+  "fallback": null
+ },
+ {
+  "id": "import-nts-field-recordings",
+  "name": "NTS - Field Recordings",
+  "url": "https://stream-mixtape-geo.ntslive.net/mixtape23",
+  "fallback": null
+ },
+ {
+  "id": "import-nts-slow-focus",
+  "name": "NTS - Slow Focus",
+  "url": "https://stream-mixtape-geo.ntslive.net/mixtape",
+  "fallback": null
+ },
+ {
+  "id": "import-psyndora-chillout",
+  "name": "Psyndora - Chillout",
+  "url": "https://cast.magicstreams.gr:9125/;",
+  "fallback": null
+ },
+ {
+  "id": "import-radio-isla-negra-slowbeat",
+  "name": "Radio Isla Negra - Slowbeat",
+  "url": "https://radioislanegra.org/radio/8000/basic.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-rain-thunderstorms-sounds",
+  "name": "Rain & Thunderstorms Sounds",
+  "url": "https://boxradio-edge-01.streamafrica.net/rain",
+  "fallback": null
+ },
+ {
+  "id": "import-sleepbot-environmental-broadcast",
+  "name": "Sleepbot Environmental Broadcast",
+  "url": "http://primarystream.sleepbot.com:8218/seb",
+  "fallback": null
+ },
+ {
+  "id": "import-sleepscapes-rain",
+  "name": "Sleepscapes - Rain",
+  "url": "https://stream.willstare.com:8850/",
+  "fallback": null
+ },
+ {
+  "id": "import-sleepscapes-waves",
+  "name": "Sleepscapes - Waves",
+  "url": "https://stream.willstare.com:8860/",
+  "fallback": null
+ },
+ {
+  "id": "import-somafm-doomed",
+  "name": "SomaFM - Doomed",
+  "url": "https://ice5.somafm.com/doomed-256-mp3",
+  "fallback": null
+ },
+ {
+  "id": "import-subsonic-radio-sr-one",
+  "name": "Subsonic Radio - SR One",
+  "url": "https://www.subsonicradio.com:8443/requests.mp3",
+  "fallback": null
+ },
+ {
+  "id": "import-subsonic-radio-sr-two-extended-plays",
+  "name": "Subsonic Radio - SR Two - Extended Plays",
+  "url": "https://www.subsonicradio.com:8443/longbois.mp3",
+  "fallback": null
+ },
+ {
+  "id": "import-subsonic-radio-wedway-peoplemover",
+  "name": "Subsonic Radio - WEDWay PeopleMover",
+  "url": "https://www.subsonicradio.com:8443/wedway.mp3",
+  "fallback": null
+ },
+ {
+  "id": "import-54house-fm",
+  "name": "54house.fm",
+  "url": "https://54house.fm:9013/stream",
+  "fallback": null
+ },
+ {
+  "id": "import-after-hours-fm",
+  "name": "After Hours FM",
+  "url": "http://fr.ah.fm:8000/",
+  "fallback": null
+ },
+ {
+  "id": "import-badradio",
+  "name": "BADRADIO",
+  "url": "https://s2.radio.co/s2b2b68744/listen",
+  "fallback": null
+ },
+ {
+  "id": "import-bassdrive",
+  "name": "Bassdrive",
+  "url": "https://www.bassdrive.com/bassdrive.m3u",
+  "fallback": null
+ },
+ {
+  "id": "import-blue-marlin-ibiza",
+  "name": "Blue Marlin Ibiza",
+  "url": "https://ibizasonica.streaming-pro.com:8001/bluemarlin",
+  "fallback": null
+ },
+ {
+  "id": "import-bondi-radio",
+  "name": "Bondi Radio",
+  "url": "https://streaming.radio.co/sfd68ddd77/listen",
+  "fallback": null
+ },
+ {
+  "id": "import-cafe-mambo",
+  "name": "Cafe Mambo",
+  "url": "http://streamer.radio.co/sd7b28e5f3/listen",
+  "fallback": null
+ },
+ {
+  "id": "import-centreforce",
+  "name": "Centreforce",
+  "url": "http://centreforce.streamgb.com:8830/320",
+  "fallback": null
+ },
+ {
+  "id": "import-deeper-shades-of-house",
+  "name": "Deeper Shades of House",
+  "url": "https://andromeda.housejunkie.ca/radio/8000/radio.mp3",
+  "fallback": null
+ },
+ {
+  "id": "import-deepvibes-radio",
+  "name": "Deepvibes Radio",
+  "url": "http://88.208.218.19:9106/stream",
+  "fallback": null
+ },
+ {
+  "id": "import-dogglounge",
+  "name": "Dogglounge",
+  "url": "http://dogglounge.com:8000/",
+  "fallback": null
+ },
+ {
+  "id": "import-dub-ninja",
+  "name": "Dub Ninja",
+  "url": "https://dub.ninja/live",
+  "fallback": null
+ },
+ {
+  "id": "import-ebm-radio",
+  "name": "EBM Radio",
+  "url": "http://www.ebm-radio.org:7000/hq",
+  "fallback": null
+ },
+ {
+  "id": "import-electro-swing-revolution",
+  "name": "Electro Swing Revolution",
+  "url": "https://streamer.radio.co/s2c3cc784b/listen",
+  "fallback": null
+ },
+ {
+  "id": "import-eurodance-radio",
+  "name": "Eurodance Radio",
+  "url": "http://daydeeeurodance.stream.laut.fm/daydeeeurodance",
+  "fallback": null
+ },
+ {
+  "id": "import-freak-beats-tekno-radio",
+  "name": "Freak Beats Tekno Radio",
+  "url": "http://fr1.nexuscast.com:8042/;stream.mp3",
+  "fallback": null
+ },
+ {
+  "id": "import-frisky-radio",
+  "name": "Frisky Radio",
+  "url": "http://stream2.friskyradio.com/frisky_mp3_hi",
+  "fallback": null
+ },
+ {
+  "id": "import-groove-radio",
+  "name": "GROOVE RADIO",
+  "url": "https://streams.radio.co/s14193ab17/listen",
+  "fallback": null
+ },
+ {
+  "id": "import-intergalactic-fm-cybernetic-broadcasting-system",
+  "name": "Intergalactic FM - Cybernetic Broadcasting System",
+  "url": "http://radio.intergalactic.fm:80/1",
+  "fallback": null
+ },
+ {
+  "id": "import-intergalactic-fm-disco-fetish",
+  "name": "Intergalactic FM - Disco Fetish",
+  "url": "https://radio.intergalactic.fm/2A",
+  "fallback": null
+ },
+ {
+  "id": "import-isekoi-radio-main-channel",
+  "name": "ISEKOI Radio - Main Channel",
+  "url": "https://public.isekoi-radio.com/listen/isekoi/radio.mp3",
+  "fallback": null
+ },
+ {
+  "id": "import-italoradio-fm",
+  "name": "Italoradio.fm",
+  "url": "http://cc6.beheerstream.com:8102/stream",
+  "fallback": null
+ },
+ {
+  "id": "import-kool-fm",
+  "name": "Kool FM",
+  "url": "https://admin.stream.rinse.fm/proxy/kool/stream",
+  "fallback": null
+ },
+ {
+  "id": "import-ksol-from-the-valleys-of-kasol",
+  "name": "KSOL - From the Valleys of Kasol",
+  "url": "https://ksol.live/hls/from_the_valleys_of_kasol/aac_hifi.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "import-ksol-suno-toh-sahi",
+  "name": "KSOL - Suno Toh Sahi",
+  "url": "https://ksol.live/hls/suno_toh_sahi/aac_hifi.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "import-limbik-frequencies",
+  "name": "Limbik Frequencies",
+  "url": "https://limbikfreq.com/listen/limbik_frequencies/320.mp3",
+  "fallback": null
+ },
+ {
+  "id": "import-minimal-mix-radio",
+  "name": "Minimal Mix Radio",
+  "url": "http://orion.shoutca.st:8750/stream",
+  "fallback": null
+ },
+ {
+  "id": "import-modular-station",
+  "name": "Modular Station",
+  "url": "https://broadcast.modular-station.com/listen/modular_station/radio.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-nightride-fm",
+  "name": "Nightride FM",
+  "url": "https://stream.nightride.fm/nightride.mp3",
+  "fallback": null
+ },
+ {
+  "id": "import-nightwave-plaza",
+  "name": "Nightwave Plaza",
+  "url": "https://radio.plaza.one/ogg",
+  "fallback": null
+ },
+ {
+  "id": "import-nts-4-to-the-floor",
+  "name": "NTS - 4 To The Floor",
+  "url": "https://stream-mixtape-geo.ntslive.net/mixtape5",
+  "fallback": null
+ },
+ {
+  "id": "import-nts-labyrinth",
+  "name": "NTS - Labyrinth",
+  "url": "https://stream-mixtape-geo.ntslive.net/mixtape31",
+  "fallback": null
+ },
+ {
+  "id": "import-nts-poolside",
+  "name": "NTS - Poolside",
+  "url": "https://stream-mixtape-geo.ntslive.net/mixtape4",
+  "fallback": null
+ },
+ {
+  "id": "import-nts-sweat",
+  "name": "NTS - Sweat",
+  "url": "https://stream-mixtape-geo.ntslive.net/mixtape24",
+  "fallback": null
+ },
+ {
+  "id": "import-old-skool-rave-tapes",
+  "name": "Old Skool Rave Tapes",
+  "url": "https://azuracast.oldskoolravetapes.co.uk/listen/old_skool_rave_tapes/listen",
+  "fallback": null
+ },
+ {
+  "id": "import-openlab-fm",
+  "name": "OpenLab FM",
+  "url": "https://ice09.fluidstream.net/openlab.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-poolsuite-fm",
+  "name": "Poolsuite FM",
+  "url": "https://s5.radio.co/sc9cb59935/listen",
+  "fallback": null
+ },
+ {
+  "id": "import-radio-biptunia",
+  "name": "Radio BipTunia",
+  "url": "https://ecast.myautodj.com:1380/listen.mp3",
+  "fallback": null
+ },
+ {
+  "id": "import-radio-dy10",
+  "name": "Radio DY10",
+  "url": "https://flux.radiody10.com/live",
+  "fallback": null
+ },
+ {
+  "id": "import-radio-isla-negra-upbeat",
+  "name": "Radio Isla Negra - Upbeat",
+  "url": "https://radioislanegra.org/listen/up/stream",
+  "fallback": null
+ },
+ {
+  "id": "import-radio-italopower",
+  "name": "Radio ItaloPower!",
+  "url": "https://stream.deevaradio.net:10443/italopower",
+  "fallback": null
+ },
+ {
+  "id": "import-rekt-network",
+  "name": "Rekt Network",
+  "url": "https://stream.rekt.network/hls/rekt/aac_hifi.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "import-sanctuary-radio",
+  "name": "Sanctuary Radio",
+  "url": "https://stream.sanctuaryradio.com/mainchannel_hq",
+  "fallback": null
+ },
+ {
+  "id": "import-serrebiradio",
+  "name": "SerrebiRadio",
+  "url": "https://radio.serrebiradio.com/listen/serrebiradio/SerrebiRadio",
+  "fallback": null
+ },
+ {
+  "id": "import-skylab-radio",
+  "name": "Skylab Radio",
+  "url": "https://stream.skylab-radio.com/live",
+  "fallback": null
+ },
+ {
+  "id": "import-sovietwave",
+  "name": "Sovietwave",
+  "url": "http://station.waveradio.org/soviet.mp3",
+  "fallback": null
+ },
+ {
+  "id": "import-space-dogs",
+  "name": "Space dogs",
+  "url": "https://listen2.streamaudio.co:8042/stream",
+  "fallback": null
+ },
+ {
+  "id": "import-sub-fm",
+  "name": "Sub.FM",
+  "url": "http://subfm.radioca.st/Sub.FM",
+  "fallback": null
+ },
+ {
+  "id": "import-synthetic-fm",
+  "name": "Synthetic FM",
+  "url": "https://mediaserv38.live-streams.nl:18040/live",
+  "fallback": null
+ },
+ {
+  "id": "import-synthetic-fm-new-italo-generation",
+  "name": "Synthetic FM - New Italo Generation",
+  "url": "https://mediaserv38.live-streams.nl:18030/stream",
+  "fallback": null
+ },
+ {
+  "id": "import-systrum-sistum-ssr2",
+  "name": "Systrum Sistum - SSR2",
+  "url": "https://systrum.net/SSR2",
+  "fallback": null
+ },
+ {
+  "id": "import-teknival-radio",
+  "name": "TEKnival Radio",
+  "url": "https://listen.teknivalradio.com/listen/teknivalradio/radio.mp3",
+  "fallback": null
+ },
+ {
+  "id": "import-tm-radio",
+  "name": "TM Radio",
+  "url": "https://stream.tm-radio.com/tribalmixes",
+  "fallback": null
+ },
+ {
+  "id": "import-ace-cafe-radio",
+  "name": "Ace Cafe Radio",
+  "url": "https://listen.radioking.com/radio/69079/stream/106852",
+  "fallback": null
+ },
+ {
+  "id": "import-bagel-radio",
+  "name": "BAGeL Radio",
+  "url": "http://ais-sa3.cdnstream1.com/2606_128.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-bbc-radio-6-music",
+  "name": "BBC Radio 6 Music",
+  "url": "http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d320000.norewind.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "import-birch-street-radio",
+  "name": "Birch Street Radio",
+  "url": "https://streaming.live365.com/a97155",
+  "fallback": null
+ },
+ {
+  "id": "import-boogaloo-radio",
+  "name": "Boogaloo Radio",
+  "url": "https://streams.radio.co/sb88c742f0/listen",
+  "fallback": null
+ },
+ {
+  "id": "import-cathedral-13",
+  "name": "Cathedral 13",
+  "url": "https://usa15.fastcast4u.com/proxy/tstamate?mp=/1",
+  "fallback": null
+ },
+ {
+  "id": "import-cosmic-fuzz",
+  "name": "Cosmic Fuzz",
+  "url": "https://15113.live.streamtheworld.com/SAM04AAC335_SC",
+  "fallback": null
+ },
+ {
+  "id": "import-the-current",
+  "name": "The Current",
+  "url": "https://current.stream.publicradio.org/current.mp3",
+  "fallback": null
+ },
+ {
+  "id": "import-dare-fm",
+  "name": "DARE FM",
+  "url": "http://hydra.cdnstream.com/1552_128",
+  "fallback": null
+ },
+ {
+  "id": "import-delicious-agony",
+  "name": "Delicious Agony",
+  "url": "http://deliciousagony.streamguys1.com/",
+  "fallback": null
+ },
+ {
+  "id": "import-folk-alley",
+  "name": "Folk Alley",
+  "url": "https://freshgrass.streamguys1.com/folkalley-128mp3",
+  "fallback": null
+ },
+ {
+  "id": "import-grateful-dead-radio",
+  "name": "Grateful Dead Radio",
+  "url": "http://108.163.245.230:8100/stream",
+  "fallback": null
+ },
+ {
+  "id": "import-ignore-radio-shoegaze",
+  "name": "Ignore Radio Shoegaze",
+  "url": "https://sp1.autopo.st/8026/stream",
+  "fallback": null
+ },
+ {
+  "id": "import-jemp-radio",
+  "name": "JEMP Radio",
+  "url": "https://streaming.radio.co/sd71de59b3/listen",
+  "fallback": null
+ },
+ {
+  "id": "import-krautrock-world",
+  "name": "Krautrock-World",
+  "url": "https://krautrockworld.stream.laut.fm/krautrockworld",
+  "fallback": null
+ },
+ {
+  "id": "import-live-jam-radio",
+  "name": "Live Jam Radio",
+  "url": "https://stations.radio-host.com/proxy/livejam/stream",
+  "fallback": null
+ },
+ {
+  "id": "import-morow",
+  "name": "Morow",
+  "url": "https://www.morow.com/morow.pls",
+  "fallback": null
+ },
+ {
+  "id": "import-nts-memory-lane",
+  "name": "NTS - Memory Lane",
+  "url": "https://stream-mixtape-geo.ntslive.net/mixtape6",
+  "fallback": null
+ },
+ {
+  "id": "import-nts-the-tube",
+  "name": "NTS - The Tube",
+  "url": "https://stream-mixtape-geo.ntslive.net/mixtape26",
+  "fallback": null
+ },
+ {
+  "id": "import-nugs-radio",
+  "name": "Nugs Radio",
+  "url": "https://radio.nugs.net/nugsnet",
+  "fallback": null
+ },
+ {
+  "id": "import-radio-bob-rockabilly",
+  "name": "Radio BOB! - Rockabilly",
+  "url": "http://streams.radiobob.de/bob-rockabilly/mp3-192/mediaplayer",
+  "fallback": null
+ },
+ {
+  "id": "import-radio-paradise",
+  "name": "Radio Paradise",
+  "url": "http://stream-dc1.radioparadise.com/rp_192m.ogg",
+  "fallback": null
+ },
+ {
+  "id": "import-radio-woodstock",
+  "name": "Radio Woodstock",
+  "url": "https://stream.revma.ihrhls.com/zc7332",
+  "fallback": null
+ },
+ {
+  "id": "import-real-punk-radio",
+  "name": "Real Punk Radio",
+  "url": "http://149.56.155.73:8080/stream",
+  "fallback": null
+ },
+ {
+  "id": "import-the-socal-sound",
+  "name": "The SoCal Sound",
+  "url": "http://playerservices.streamtheworld.com/api/livestream-redirect/KCSNFMAAC.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-yacht-rock-miami",
+  "name": "Yacht Rock Miami",
+  "url": "https://usa20.fastcast4u.com:4100/1753014835",
+  "fallback": null
+ },
+ {
+  "id": "import-christmas-fm-ireland",
+  "name": "Christmas FM Ireland",
+  "url": "https://christmasfm.cdnstream1.com/2547_128.mp3",
+  "fallback": null
+ },
+ {
+  "id": "import-the-christmas-station",
+  "name": "The Christmas Station",
+  "url": "http://stream.radio.co/s63541ce9b/listen",
+  "fallback": null
+ },
+ {
+  "id": "import-dead-air",
+  "name": "Dead Air",
+  "url": "https://screamcheese.radioca.st/stream",
+  "fallback": null
+ },
+ {
+  "id": "import-holidaze-halloween-radio",
+  "name": "Holidaze Halloween Radio",
+  "url": "https://ec3.yesstreaming.net:4355/stream",
+  "fallback": null
+ },
+ {
+  "id": "import-klassik-radio-christmas",
+  "name": "Klassik Radio - Christmas",
+  "url": "http://stream.klassikradio.de/christmas/mp3-192",
+  "fallback": null
+ },
+ {
+  "id": "import-walm-christmas-vinyl",
+  "name": "WALM - Christmas Vinyl",
+  "url": "https://icecast.walmradio.com:8443/christmas",
+  "fallback": null
+ },
+ {
+  "id": "import-bbc-radio-1-england",
+  "name": "BBC Radio 1 (England)",
+  "url": "http://as-hls-uk-live.akamaized.net/pool_904/live/uk/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio%3d128000.norewind.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "import-bbc-radio-1xtra",
+  "name": "BBC Radio 1Xtra",
+  "url": "http://as-hls-uk-live.akamaized.net/pool_904/live/uk/bbc_1xtra/bbc_1xtra.isml/bbc_1xtra-audio%3d128000.norewind.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "import-bbc-radio-2",
+  "name": "BBC Radio 2",
+  "url": "http://as-hls-uk-live.akamaized.net/pool_904/live/uk/bbc_radio_two/bbc_radio_two.isml/bbc_radio_two-audio%3d128000.norewind.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "import-candofm",
+  "name": "CandoFM",
+  "url": "http://streaming04.liveboxstream.uk:8128/stream",
+  "fallback": null
+ },
+ {
+  "id": "import-capital-uk",
+  "name": "Capital (UK)",
+  "url": "http://icecast.thisisdax.com/CapitalUK",
+  "fallback": null
+ },
+ {
+  "id": "import-capital-dance",
+  "name": "Capital Dance",
+  "url": "http://icecast.thisisdax.com/CapitalDance",
+  "fallback": null
+ },
+ {
+  "id": "import-capital-xtra-uk",
+  "name": "Capital XTRA (UK)",
+  "url": "http://icecast.thisisdax.com/CapitalXTRANational",
+  "fallback": null
+ },
+ {
+  "id": "import-capital-xtra-reloaded",
+  "name": "Capital XTRA Reloaded",
+  "url": "http://icecast.thisisdax.com/CapitalXTRAReloaded",
+  "fallback": null
+ },
+ {
+  "id": "import-classic-fm-uk",
+  "name": "Classic FM (UK)",
+  "url": "http://icecast.thisisdax.com/ClassicFM",
+  "fallback": null
+ },
+ {
+  "id": "import-forth-1",
+  "name": "Forth 1",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/forth1.mp3",
+  "fallback": null
+ },
+ {
+  "id": "import-gold",
+  "name": "Gold",
+  "url": "http://icecast.thisisdax.com/Gold",
+  "fallback": null
+ },
+ {
+  "id": "import-heart-north-west-england-north-lancashire-cumbria",
+  "name": "Heart (North West England) (North Lancashire & Cumbria)",
+  "url": "http://icecast.thisisdax.com/HeartNorthLancsCumbria",
+  "fallback": null
+ },
+ {
+  "id": "import-heart-uk",
+  "name": "Heart (UK)",
+  "url": "http://icecast.thisisdax.com/HeartUK",
+  "fallback": null
+ },
+ {
+  "id": "import-heart-00s",
+  "name": "Heart 00s",
+  "url": "http://icecast.thisisdax.com/Heart00s",
+  "fallback": null
+ },
+ {
+  "id": "import-heart-70s",
+  "name": "Heart 70s",
+  "url": "http://icecast.thisisdax.com/Heart70s",
+  "fallback": null
+ },
+ {
+  "id": "import-heart-80s",
+  "name": "Heart 80s",
+  "url": "http://icecast.thisisdax.com/Heart80s",
+  "fallback": null
+ },
+ {
+  "id": "import-heart-90s",
+  "name": "Heart 90s",
+  "url": "http://icecast.thisisdax.com/Heart90s",
+  "fallback": null
+ },
+ {
+  "id": "import-heart-dance",
+  "name": "Heart Dance",
+  "url": "http://icecast.thisisdax.com/HeartDance",
+  "fallback": null
+ },
+ {
+  "id": "import-heart-xmas",
+  "name": "Heart Xmas",
+  "url": "http://icecast.thisisdax.com/HeartXmas",
+  "fallback": null
+ },
+ {
+  "id": "import-lake-district-radio",
+  "name": "Lake District Radio",
+  "url": "https://streamer.radio.co:80/sf97bc756a/listen",
+  "fallback": null
+ },
+ {
+  "id": "import-radio-x-uk",
+  "name": "Radio X (UK)",
+  "url": "http://icecast.thisisdax.com/RadioXUK",
+  "fallback": null
+ },
+ {
+  "id": "import-rock-fm",
+  "name": "Rock FM",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/rock.mp3",
+  "fallback": null
+ },
+ {
+  "id": "import-smooth-chill",
+  "name": "Smooth Chill",
+  "url": "http://icecast.thisisdax.com/SmoothChill",
+  "fallback": null
+ },
+ {
+  "id": "import-smooth-country",
+  "name": "Smooth Country",
+  "url": "http://icecast.thisisdax.com/SmoothCountry",
+  "fallback": null
+ },
+ {
+  "id": "import-smooth-radio-lake-district",
+  "name": "Smooth Radio (Lake District)",
+  "url": "http://icecast.thisisdax.com/SmoothLakeDistrict",
+  "fallback": null
+ },
+ {
+  "id": "import-smooth-radio-uk",
+  "name": "Smooth Radio (UK)",
+  "url": "http://icecast.thisisdax.com/SmoothUK",
+  "fallback": null
+ },
+ {
+  "id": "import-virgin-radio",
+  "name": "Virgin Radio",
+  "url": "http://radio.virginradio.co.uk/stream?ref=rf",
+  "fallback": null
+ },
+ {
+  "id": "import-virgin-radio-80s-plus",
+  "name": "Virgin Radio 80s PLUS",
+  "url": "http://radio.virginradio.co.uk/stream-pride?ref=rf",
+  "fallback": null
+ },
+ {
+  "id": "import-virgin-radio-anthems",
+  "name": "Virgin Radio Anthems",
+  "url": "http://radio.virginradio.co.uk/stream-anthems?ref=rf",
+  "fallback": null
+ },
+ {
+  "id": "import-virgin-radio-chilled",
+  "name": "Virgin Radio Chilled",
+  "url": "http://radio.virginradio.co.uk/stream-chilled?ref=rf",
+  "fallback": null
+ },
+ {
+  "id": "import-absolute-classic-rock",
+  "name": "Absolute Classic Rock",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/absoluteclassicrock.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-absolute-radio",
+  "name": "Absolute Radio",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/absoluteradio.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-absolute-radio-00s",
+  "name": "Absolute Radio 00s",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/absolute00s.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-absolute-radio-60s",
+  "name": "Absolute Radio 60s",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/absolute60s.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-absolute-radio-70s",
+  "name": "Absolute Radio 70s",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/absolute70s.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-absolute-radio-80s",
+  "name": "Absolute Radio 80s",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/absolute80s.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-absolute-radio-90s",
+  "name": "Absolute Radio 90s",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/absolute90s.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-absolute-radio-country",
+  "name": "Absolute Radio Country",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/countryhits.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-scala-radio",
+  "name": "Scala Radio",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/scala.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-magic-london",
+  "name": "Magic (London)",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/magic1054.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-magic-chilled",
+  "name": "Magic Chilled",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/magicchilled.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-magic-soul",
+  "name": "Magic Soul",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/magicsoul.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-mellow-magic",
+  "name": "Mellow Magic",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/magicmellow.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-heat-radio",
+  "name": "heat Radio",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/heat.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-jazz-fm",
+  "name": "Jazz FM",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/jazz.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-kerrang-radio",
+  "name": "Kerrang! Radio",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/kerrang.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-kiss-uk",
+  "name": "KISS (UK)",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/kissnational.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-kiss-fresh",
+  "name": "KISS FRESH",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/kissfresh.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-kisstory",
+  "name": "KISSTORY",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/kisstory.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-planet-rock",
+  "name": "Planet Rock",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/planetrock.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-greatest-hits-radio-north-west-cumbria",
+  "name": "Greatest Hits Radio (North West) (Cumbria)",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/cfm.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-hits-radio-manchester",
+  "name": "Hits Radio (Manchester)",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/key.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-hits-radio-uk",
+  "name": "Hits Radio (UK)",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/hits.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-hits-radio-pride",
+  "name": "Hits Radio Pride",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/hitsradiopride.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-boom-radio",
+  "name": "Boom Radio",
+  "url": "http://listen-boomradio.sharp-stream.com/65_boom_radio_live_48?ref=RF",
+  "fallback": null
+ },
+ {
+  "id": "import-boom-light",
+  "name": "Boom Light",
+  "url": "http://listen-boomradio.sharp-stream.com/65_boom_light_48_aac?ref=RF",
+  "fallback": null
+ },
+ {
+  "id": "import-clyde-1",
+  "name": "Clyde 1",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/clyde1.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-cool-fm",
+  "name": "Cool FM",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/coolfm.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-downtown-country",
+  "name": "Downtown Country",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/downtowncountry.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-downtown-radio",
+  "name": "Downtown Radio",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/downtown.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-free-radio-birmingham",
+  "name": "Free Radio (Birmingham)",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/freebirmingham.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-gem",
+  "name": "Gem",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/gem106.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-hallam-fm",
+  "name": "Hallam FM",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/hallam.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-lincs-fm",
+  "name": "Lincs FM",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/net1lincoln.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-metro-radio",
+  "name": "Metro Radio",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/metro.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-mfr",
+  "name": "MFR",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/mfrfm.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-northsound-1",
+  "name": "Northsound 1",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/northsound1.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-pirate-fm-west",
+  "name": "Pirate FM (West)",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/net1cornwall.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-pulse-1",
+  "name": "Pulse 1",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/net1bradford.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-radio-borders",
+  "name": "Radio Borders",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/borders.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-radio-city",
+  "name": "Radio City",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/city.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-signal-1",
+  "name": "Signal 1",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/net1stoke.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-tay-2",
+  "name": "Tay 2",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/tayam.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-tay-fm",
+  "name": "Tay FM",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/tayfm.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-tfm",
+  "name": "TFM",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/tfm.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-the-wave",
+  "name": "The Wave",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/net1swansea.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-viking-fm",
+  "name": "Viking FM",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/viking.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-wave-105",
+  "name": "Wave 105",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/wave105.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-west-fm",
+  "name": "West FM",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/westfm.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-west-sound-ayrshire",
+  "name": "West Sound (Ayrshire)",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/westsound.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-sunshine-fm-104-9",
+  "name": "Sunshine FM 104.9",
+  "url": "https://21363.live.streamtheworld.com/4SFM_SC",
+  "fallback": null
+ },
+ {
+  "id": "playlist-absolute-10s",
+  "name": "Absolute 10s",
+  "url": "https://icy-e-bab-04-cr.sharp-stream.com/absolute10s.mp3",
+  "fallback": null
+ },
+ {
+  "id": "playlist-absolute-20s",
+  "name": "Absolute 20s",
+  "url": "https://icy-e-bab-04-cr.sharp-stream.com/absolute20s.mp3",
+  "fallback": null
+ },
+ {
+  "id": "playlist-magic-radio",
+  "name": "Magic Radio",
+  "url": "https://icy-e-bab-04-cr.sharp-stream.com/magic.mp3",
+  "fallback": null
+ },
+ {
+  "id": "playlist-magic-at-the-musicals",
+  "name": "Magic at the Musicals",
+  "url": "https://icy-e-bab-04-cr.sharp-stream.com/magicmusicals.mp3",
+  "fallback": null
+ },
+ {
+  "id": "playlist-greatest-hits-radio",
+  "name": "Greatest Hits Radio",
+  "url": "https://icy-e-bab-04-cr.sharp-stream.com/greatesthitsradio.mp3",
+  "fallback": null
+ },
+ {
+  "id": "playlist-smooth-70s",
+  "name": "Smooth 70s",
+  "url": "https://media-ssl.musicradio.com/Smooth70sMP3.mp3",
+  "fallback": null
+ },
+ {
+  "id": "playlist-smooth-80s",
+  "name": "Smooth 80s",
+  "url": "https://media-ssl.musicradio.com/Smooth80sMP3.mp3",
+  "fallback": null
+ },
+ {
+  "id": "playlist-radio-x-classic-rock",
+  "name": "Radio X Classic Rock",
+  "url": "https://media-ssl.musicradio.com/RadioXClassicRockMP3.mp3",
+  "fallback": null
+ },
+ {
+  "id": "playlist-lbc",
+  "name": "LBC",
+  "url": "https://media-ssl.musicradio.com/LBCMP3.mp3",
+  "fallback": null
+ },
+ {
+  "id": "playlist-lbc-news",
+  "name": "LBC News",
+  "url": "https://media-ssl.musicradio.com/LBCNewsMP3.mp3",
+  "fallback": null
+ },
+ {
+  "id": "playlist-talksport",
+  "name": "talkSPORT",
+  "url": "https://radio.talksport.com/stream/talksport.mp3",
+  "fallback": null
+ },
+ {
+  "id": "playlist-talkradio",
+  "name": "talkRADIO",
+  "url": "https://radio.talkradio.co.uk/stream/talkradio.mp3",
+  "fallback": null
+ },
+ {
+  "id": "playlist-1-fm-bay-smooth-jazz",
+  "name": "1.FM Bay Smooth Jazz",
+  "url": "http://185.33.21.112/smoothjazz_128.mp3",
+  "fallback": null
+ },
+ {
+  "id": "playlist-1-fm-absolute-country-hits",
+  "name": "1.FM Absolute Country Hits",
+  "url": "http://185.33.21.112/country_128.mp3",
+  "fallback": null
+ },
+ {
+  "id": "playlist-1-fm-classic-rock",
+  "name": "1.FM Classic Rock",
+  "url": "http://185.33.21.112/classicrock_128.mp3",
+  "fallback": null
+ },
+ {
+  "id": "playlist-181-fm-awesome-80s",
+  "name": "181.FM Awesome 80s",
+  "url": "http://listen.181fm.com/181-awesome80s_128k.mp3",
+  "fallback": null
+ },
+ {
+  "id": "playlist-181-fm-power-181",
+  "name": "181.FM Power 181",
+  "url": "http://listen.181fm.com/181-power_128k.mp3",
+  "fallback": null
+ },
+ {
+  "id": "playlist-181-fm-the-buzz",
+  "name": "181.FM The Buzz",
+  "url": "http://listen.181fm.com/181-buzz_128k.mp3",
+  "fallback": null
+ },
+ {
+  "id": "playlist-181-fm-the-eagle",
+  "name": "181.FM The Eagle",
+  "url": "http://listen.181fm.com/181-eagle_128k.mp3",
+  "fallback": null
+ },
+ {
+  "id": "playlist-181-fm-oldies-101",
+  "name": "181.FM Oldies 101",
+  "url": "http://listen.181fm.com/181-oldies_128k.mp3",
+  "fallback": null
+ },
+ {
+  "id": "playlist-181-fm-lite-101",
+  "name": "181.FM Lite 101",
+  "url": "http://listen.181fm.com/181-lite_128k.mp3",
+  "fallback": null
+ },
+ {
+  "id": "playlist-181-fm-the-office",
+  "name": "181.FM The Office",
+  "url": "http://listen.181fm.com/181-office_128k.mp3",
+  "fallback": null
+ },
+ {
+  "id": "playlist-somafm-deep-space-one",
+  "name": "SomaFM Deep Space One",
+  "url": "https://ice1.somafm.com/deepspaceone-128-mp3.mp3",
+  "fallback": null
+ },
+ {
+  "id": "playlist-somafm-boot-liquor",
+  "name": "SomaFM Boot Liquor",
+  "url": "https://ice1.somafm.com/bootliquor-128-mp3.mp3",
+  "fallback": null
+ },
+ {
+  "id": "playlist-somafm-metal-detector",
+  "name": "SomaFM Metal Detector",
+  "url": "https://ice1.somafm.com/metal-128-mp3.mp3",
+  "fallback": null
+ },
+ {
+  "id": "playlist-somafm-thistleradio",
+  "name": "SomaFM ThistleRadio",
+  "url": "https://ice1.somafm.com/thistle-128-mp3.mp3",
+  "fallback": null
+ },
+ {
+  "id": "playlist-somafm-illinois-street-lounge",
+  "name": "SomaFM Illinois Street Lounge",
+  "url": "https://ice1.somafm.com/illstreet-128-mp3.mp3",
+  "fallback": null
+ },
+ {
+  "id": "playlist-radio-paradise-world-etc-mix",
+  "name": "Radio Paradise World / Etc Mix",
+  "url": "https://stream.radioparadise.com/world-etc-128.mp3",
+  "fallback": null
+ },
+ {
+  "id": "playlist-bbc-radio-1",
+  "name": "BBC Radio 1",
+  "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_radio_one.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "playlist-bbc-radio-3",
+  "name": "BBC Radio 3",
+  "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_radio_three.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "playlist-bbc-radio-4",
+  "name": "BBC Radio 4",
+  "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_radio_fourfm.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "playlist-bbc-radio-4-extra",
+  "name": "BBC Radio 4 Extra",
+  "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_radio_four_extra.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "playlist-bbc-radio-5-live",
+  "name": "BBC Radio 5 Live",
+  "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_radio_five_live.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "playlist-bbc-radio-5-sports-extra",
+  "name": "BBC Radio 5 Sports Extra",
+  "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_radio_five_live_sports_extra.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "playlist-bbc-radio-asian-network",
+  "name": "BBC Radio Asian Network",
+  "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_asian_network.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "playlist-bbc-world-service",
+  "name": "BBC World Service",
+  "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "playlist-bbc-world-service-english",
+  "name": "BBC World Service English",
+  "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service_english.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "playlist-npr-news",
+  "name": "NPR News",
+  "url": "https://npr-ice.streamguys1.com/live.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "playlist-wnyc-93-9-fm",
+  "name": "WNYC 93.9 FM",
+  "url": "https://fm939.wnyc.org/wnycfm.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "playlist-wnyc-am-820",
+  "name": "WNYC AM 820",
+  "url": "https://am820.wnyc.org/wnycam.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "playlist-wbez-91-5",
+  "name": "WBEZ 91.5",
+  "url": "https://stream.wbez.org/live.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "playlist-kutx-98-9",
+  "name": "KUTX 98.9",
+  "url": "https://kutx.streamguys1.com/kutx-web.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "playlist-kut-90-5",
+  "name": "KUT 90.5",
+  "url": "https://kut.streamguys1.com/kut-web.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "playlist-kpcc-89-3",
+  "name": "KPCC 89.3",
+  "url": "https://live.scpr.org/kpcclive.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "playlist-kcrw-89-9",
+  "name": "KCRW 89.9",
+  "url": "https://kcrw.streamguys1.com/kcrw_192k_mp3_e24_internet_radio.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "playlist-kqed-88-5",
+  "name": "KQED 88.5",
+  "url": "https://streams.kqed.org/kqedfm.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "playlist-wamu-88-5",
+  "name": "WAMU 88.5",
+  "url": "https://wamu.streamguys1.com/wamu-web.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "playlist-wbur-90-9",
+  "name": "WBUR 90.9",
+  "url": "https://wbur.streamguys1.com/wbur-web.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "playlist-minnesota-public-radio-news",
+  "name": "Minnesota Public Radio News",
+  "url": "https://mpr-news.streamguys1.com/mprnews.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "playlist-minnesota-public-radio-classical",
+  "name": "Minnesota Public Radio Classical",
+  "url": "https://mpr-classical.streamguys1.com/mprclassical.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "playlist-minnesota-public-radio-current",
+  "name": "Minnesota Public Radio Current",
+  "url": "https://mpr-current.streamguys1.com/mprcurrent.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-bay-trust-radio",
+  "name": "Bay Trust Radio",
+  "url": "http://hydra.shoutca.st:8064/stream2",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-bbc-radio-4-dab",
+  "name": "BBC Radio 4 (DAB)",
+  "url": "http://as-hls-uk-live.akamaized.net/pool_904/live/uk/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio%3d128000.norewind.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-bbc-radio-4-lw",
+  "name": "BBC Radio 4 (LW)",
+  "url": "http://as-hls-uk-live.akamaized.net/pool_904/live/uk/bbc_radio_fourlw/bbc_radio_fourlw.isml/bbc_radio_fourlw-audio%3d128000.norewind.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-bbc-radio-cumbria-fm",
+  "name": "BBC Radio Cumbria (FM)",
+  "url": "http://as-hls-uk-live.akamaized.net/pool_904/live/uk/bbc_radio_cumbria/bbc_radio_cumbria.isml/bbc_radio_cumbria-audio%3d128000.norewind.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-bbc-radio-lancashire",
+  "name": "BBC Radio Lancashire",
+  "url": "http://as-hls-uk-live.akamaized.net/pool_904/live/uk/bbc_radio_lancashire/bbc_radio_lancashire.isml/bbc_radio_lancashire-audio%3d128000.norewind.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-bbc-radio-london-fm",
+  "name": "BBC Radio London (FM)",
+  "url": "http://as-hls-uk-live.akamaized.net/pool_904/live/uk/bbc_london/bbc_london.isml/bbc_london-audio%3d128000.norewind.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-bbc-radio-manchester-dab",
+  "name": "BBC Radio Manchester (DAB)",
+  "url": "http://as-hls-uk-live.akamaized.net/pool_904/live/uk/bbc_radio_manchester/bbc_radio_manchester.isml/bbc_radio_manchester-audio%3d128000.norewind.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-forth-2",
+  "name": "Forth 2",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/forth2.mp3",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-lbc-uk",
+  "name": "LBC (UK)",
+  "url": "http://media-the.musicradio.com:80/LBCUK",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-lbc-news-uk",
+  "name": "LBC News (UK)",
+  "url": "http://media-the.musicradio.com:80/LBCNewsUK",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-talksport-uk",
+  "name": "talkSPORT (UK)",
+  "url": "http://radio.talksport.com/stream-mobile?ref=rf",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-talksport-2",
+  "name": "talkSPORT 2",
+  "url": "http://radio.talksport.com/stream2?ref=rf",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-clyde-2",
+  "name": "Clyde 2",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/clyde2.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-mfr-2",
+  "name": "MFR 2",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/mfram.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-northsound-2",
+  "name": "Northsound 2",
+  "url": "http://edge-bauerall-01-gos2.sharp-stream.com/northsound2.aac",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-bollywood-gaane-purane",
+  "name": "Bollywood Gaane Purane",
+  "url": "https://stream.zeno.fm/6n6ewddtad0uv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-hindi-gold-radio",
+  "name": "Hindi Gold Radio",
+  "url": "https://azuracast.vibesounds.in:8010/radio.mp3",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-fnf-fm-hindi-bollywood",
+  "name": "Fnf.Fm Hindi Bollywood",
+  "url": "http://192.99.8.192:5032/;stream",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-radio-retro-bollywood-90s",
+  "name": "Radio Retro Bollywood 90s",
+  "url": "https://stream-143.zeno.fm/fdgs82xkzhhvv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-kumar-sanu-radio",
+  "name": "Kumar Sanu Radio",
+  "url": "https://stream-164.zeno.fm/shxt7qxapy8uv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-radio-digital-malayali",
+  "name": "Radio Digital Malayali",
+  "url": "https://radio.digitalmalayali.in/listen/stream/radio.mp3",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-radio-bollyfm",
+  "name": "Radio BollyFm",
+  "url": "http://stream.radiobollyfm.in:8201/hd?t=1526570335",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-hits-of-bollywood",
+  "name": "Hits Of Bollywood",
+  "url": "http://stream.zeno.fm/8ty8szwpwfeuv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-radio-mirchi-hindi",
+  "name": "Radio Mirchi Hindi",
+  "url": "https://eu8.fastcast4u.com/proxy/clyedupq/stream",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-bollywood-alka-yagnik",
+  "name": "Bollywood Alka Yagnik",
+  "url": "https://drive.uber.radio/uber/bollywoodalkayagnik/icecast.audio",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-exclusively-bollywood",
+  "name": "Exclusively Bollywood",
+  "url": "https://streaming.exclusive.radio/er/bollywood/icecast.audio",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-kumbakonam-city-fm",
+  "name": "Kumbakonam City FM",
+  "url": "https://stream-153.zeno.fm/rccfazrylepvv?zs=aqohoyfTQ-SJ3BsW-sM-x",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-quran-radio-with-bangla-translation",
+  "name": "Quran Radio With Bangla Translation",
+  "url": "https://stream.zeno.fm/nuf7pfcwn18uv.m3u",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-my-90s-bengali",
+  "name": "My 90s Bengali",
+  "url": "https://stream.zeno.fm/mybangla",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-all-india-radio-air-marathi",
+  "name": "All India Radio - AIR Marathi",
+  "url": "https://stream.zeno.fm/air-marathi",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-vismaya-kerala-malayalam-radio",
+  "name": "Vismaya Kerala Malayalam Radio",
+  "url": "https://stream.zeno.fm/vismaya",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-malayalam-top-100",
+  "name": "Malayalam Top 100",
+  "url": "https://stream.zeno.fm/malayalam-top-100",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-namm-radio-india",
+  "name": "Namm Radio India",
+  "url": "https://stream.zeno.fm/namm-radio",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-power-fm-kannada",
+  "name": "Power FM Kannada",
+  "url": "https://stream.zeno.fm/power-fm-kannada",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-kashmir-online-radio",
+  "name": "Kashmir Online Radio",
+  "url": "https://stream.zeno.fm/kashmir-online-radio",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-ayman-studio-fm",
+  "name": "AYMAN STUDIO FM",
+  "url": "https://stream.zeno.fm/hp6ie2igbpvvv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-fenn-radio-tunisia",
+  "name": "Fenn Radio Tunisia",
+  "url": "https://stream.zeno.fm/76e9f1gsduhvv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-radio-azrou-morocco",
+  "name": "Radio Azrou Morocco",
+  "url": "https://stream.zeno.fm/nzdw7gqc0s8uv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-my-arabesk-fm",
+  "name": "My Arabesk FM",
+  "url": "https://stream.zeno.fm/efstkoxf4botv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-rotana-fm-riyadh",
+  "name": "Rotana FM Riyadh",
+  "url": "http://philae.shoutca.st:8250/stream",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-maura-radio-arabic",
+  "name": "Maura Radio Arabic",
+  "url": "https://stream.zeno.fm/fpasc3up26ptv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-a-f-r-o-505-arabic",
+  "name": "A f R o 505 Arabic",
+  "url": "https://stream.zeno.fm/7wozjkc8x0vvv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-arabic-songs-riyadh",
+  "name": "Arabic Songs Riyadh",
+  "url": "https://stream.zeno.fm/9i7dabxxfwsuv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-remix-s-dj-arabic",
+  "name": "Remix S-DJ Arabic",
+  "url": "https://stream.zeno.fm/pdeizhgrtrstv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-ma-hit-radio-maroc",
+  "name": "MA:-Hit Radio Maroc",
+  "url": "https://stream.zeno.fm/une3a02mb",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-asmaaxx-by-mx2",
+  "name": "asmaaxx BY MX2",
+  "url": "https://stream.zeno.fm/rduelmumm6buv.m3u",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-la-salsa-cubana",
+  "name": "La Salsa Cubana",
+  "url": "https://stream.zeno.fm/uf2r0d5ny39uv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-radiole",
+  "name": "RADIOLE",
+  "url": "https://20043.live.streamtheworld.com/RADIOLE.mp3",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-kiss-music-fm-spain",
+  "name": "Kiss Music FM Spain",
+  "url": "https://stream.zeno.fm/aq899a53rs8uv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-hitz-90s-fm-spain",
+  "name": "Hitz 90s FM Spain",
+  "url": "https://stream.zeno.fm/f2qmny74gd0uv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-hitz-funky-radio-spain",
+  "name": "Hitz Funky Radio Spain",
+  "url": "https://stream.zeno.fm/azgx0ktf4p8uv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-no-1-phonk-radio",
+  "name": "No.1 PHONK Radio",
+  "url": "http://stream.zeno.fm/71ntub27u18uv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-1more-french",
+  "name": "1MORE French",
+  "url": "http://stream.1more.fr/1more-french-128.mp3",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-432hz-radio",
+  "name": "432Hz Radio",
+  "url": "http://stream.zeno.fm/er3nkny6fd0uv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-50s-60s-retro-hits",
+  "name": "50s 60s Retro Hits",
+  "url": "https://stream.zeno.fm/pxzwykxbluitv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-italia-hits-italia",
+  "name": "ITALIA Hits Italia",
+  "url": "https://icy.unitedradio.it/um011.mp3",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-100-nu-disco-central-radio",
+  "name": "100 Nu-Disco Central Radio",
+  "url": "https://stream.zeno.fm/jqhhzffjynbuv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-deegay-pop-dance",
+  "name": "DeeGay Pop & Dance",
+  "url": "https://stream.deegay.fm/deegay1.mp3",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-radio-gemini",
+  "name": "Radio Gemini",
+  "url": "https://geminione.it/proxy/gemini/stream",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-reyfm-k-pop",
+  "name": "REYFM K-Pop",
+  "url": "https://listen.reyfm.de/kpop_320kbps.mp3",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-r-dio-barro-preto-comunit-ria-fm",
+  "name": "Rádio Barro Preto Comunitária FM",
+  "url": "https://stream.zeno.fm/2zn7fsvrs0fuv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-web-r-dio-hits",
+  "name": "Web Rádio Hits",
+  "url": "https://stream.zeno.fm/hq2f26zhcq8uv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-r-dio-sintonia-mg",
+  "name": "Rádio Sintonia MG",
+  "url": "https://stream.zeno.fm/l8eht69tzcxuv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-amargosa-sucupira-fm",
+  "name": "Amargosa Sucupira FM",
+  "url": "https://stream.zeno.fm/949ygw73z4zuv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-engelliler-radyo",
+  "name": "Engelliler Radyo",
+  "url": "https://stream.zeno.fm/iuqovax9ftsvv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-lp-roman-fm",
+  "name": "LP Roman FM",
+  "url": "https://stream.zeno.fm/netvowp5t54uv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-lp-world-fm",
+  "name": "LP World FM",
+  "url": "https://stream.zeno.fm/hqjssdugsydvv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-axa-rojava",
+  "name": "Axa Rojava",
+  "url": "https://stream.zeno.fm/h6mn2c8ha8zuv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-radio-mojdeh",
+  "name": "Radio Mojdeh",
+  "url": "http://ic2326.c1261.fastcast4u.com:8080/stream",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-go-iran-radio",
+  "name": "go Iran Radio",
+  "url": "https://stream.zeno.fm/v5kxmagseg0uv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-radio-bllaca",
+  "name": "Radio BLLACA",
+  "url": "https://stream.zeno.fm/0smrlmhdbxuuv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-awr-indonesian-bahasa-indonesia",
+  "name": "AWR Indonesian - Bahasa Indonesia",
+  "url": "https://stream.zeno.fm/awr-indonesian",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-fat93-radio-thailand",
+  "name": "FAT93 Radio Thailand",
+  "url": "https://stream.zeno.fm/fat93-radio-thailand",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-gensokyo-radio",
+  "name": "Gensokyo Radio",
+  "url": "https://stream.gensokyoradio.net/3",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-j-pop-christmas",
+  "name": "J-Pop Christmas",
+  "url": "https://cast3.torontocast.com:1170/;",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-anime-para-ti",
+  "name": "Anime Para Ti",
+  "url": "https://stream.zeno.fm/qpn8mkt8c4duv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-city-poppers",
+  "name": "City Poppers",
+  "url": "https://stream.zeno.fm/ricmeoweux2uv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-station",
+  "name": "大富ラジオ",
+  "url": "https://stream.zeno.fm/oaxp6mswcqltv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-vocaloid-radio-classic",
+  "name": "Vocaloid Radio Classic",
+  "url": "https://stream.zeno.fm/0qmy834zm7zuv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-greenhouse-citypop",
+  "name": "Greenhouse CityPOP",
+  "url": "https://stream.zeno.fm/nh2e3gcagc9uv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-big-b-radio-kpop",
+  "name": "Big B Radio KPOP",
+  "url": "https://antares.dribbcast.com/proxy/kpop?mp=/s",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-listen-moe-k-pop",
+  "name": "Listen.moe K-Pop",
+  "url": "https://listen.moe/kpop/fallback",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-world-hits-kpop",
+  "name": "World Hits Kpop",
+  "url": "https://stream.zeno.fm/7qk8gcygk5zuv",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-k-universe",
+  "name": "k-Universe",
+  "url": "http://manager11.streamradio.fr:2710/stream",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-arirang-radio-seoul",
+  "name": "Arirang Radio Seoul",
+  "url": "http://amdlive-ch03-ctnd-com.akamaized.net/arirang_3ch/arirang_3ch_audio/chunklist_b128000.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-kbs-world",
+  "name": "KBS World",
+  "url": "https://akariko-bck1.sankuria.sbs/stream/jp/kbs_world/stream-output.m3u8?mode=hls",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-kntv",
+  "name": "KNTV",
+  "url": "https://akariko-bck1.sankuria.sbs/stream/jp/kntv/stream-output.m3u8?mode=hls",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-mnet",
+  "name": "Mnet",
+  "url": "https://akariko-bck1.sankuria.sbs/stream/jp/mnet/stream-output.m3u8?mode=hls",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-mandarin-station-98-3-fm",
+  "name": "Mandarin Station 98.3 FM",
+  "url": "https://stream01-ssl.arenastreaming.com:8043/stream",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-2ac-australian-chinese-radio-mandarin",
+  "name": "2AC Australian Chinese Radio Mandarin",
+  "url": "https://s1.voscast.com:10557/stream",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-nhk-world-radio-japanese",
+  "name": "NHK World Radio Japanese",
+  "url": "https://master.nhkworld.jp/nhkworld-radio/pl/playlist.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-nhk-world-radio-korean",
+  "name": "NHK World Radio Korean",
+  "url": "https://master.nhkworld.jp/nhkworld-radio/kr/playlist.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-air-fm-gold",
+  "name": "AIR FM Gold",
+  "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio005/playlist.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-air-tamil",
+  "name": "AIR Tamil",
+  "url": "http://airtamil-lh.akamaihd.net/i/airtamil_1@507817/master.m3u8",
+  "fallback": null
+ },
+ {
+  "id": "import-supplied-air-telugu",
+  "name": "AIR Telugu",
+  "url": "http://airtelugu-lh.akamaihd.net/i/airtelugu_1@507818/master.m3u8",
+  "fallback": null
+ }
+]
