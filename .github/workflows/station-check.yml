@@ -1,0 +1,57 @@
+name: Nightly station check
+
+# Runs in the PUBLIC submat/RadioCherry repository. Every night it tests the
+# stations, then publishes only the ones that play to the `station-catalogue`
+# branch. The app downloads stations.json.gz from that branch. Logs
+# (report.md, dead_stations.csv) are kept on the same branch; nothing is shown
+# in the app.
+on:
+  schedule:
+    - cron: '30 20 * * *'   # 02:00 IST every night
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: station-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - name: Check out tools
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Test every station
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 tools/station_check/check_stations.py --out out
+
+      - name: Publish to the station-catalogue branch
+        shell: bash
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          cp out/report.md "$GITHUB_STEP_SUMMARY"
+          WORK="$RUNNER_TEMP/catalogue"
+          mkdir -p "$WORK"
+          cp out/stations.json.gz out/report.md out/dead_stations.csv "$WORK/"
+          cd "$WORK"
+          git init -q
+          git checkout -q -b station-catalogue
+          git config user.name "radio-cherry-bot"
+          git config user.email "radio-cherry-bot@users.noreply.github.com"
+          git add stations.json.gz report.md dead_stations.csv
+          git commit -q -m "Station check $(date -u +%Y-%m-%dT%H:%MZ)"
+          # One commit only: the branch is replaced each night so the repository stays small.
+          git push -q --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" station-catalogue
