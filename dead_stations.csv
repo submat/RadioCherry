@@ -1,0 +1,604 @@
+source,id,name,url,reason
+directory,960c2914-0601-11e8-ae97-52543be04c81,RFI Afrique,http://live02.rfi.fr/rfiafrique-64.mp3,URLError
+directory,e3d8f94f-156e-11e9-a80b-52543be04c81,Вести FM,http://icecast.vgtrk.cdnvideo.ru/vestifm,HTTP 404
+directory,9618a87b-0601-11e8-ae97-52543be04c81,ORBITAL,http://centova.radios.pt:8401/;listen.pls,playlist with no working entry
+directory,24711f7f-8ff5-4141-8e0f-ab17f3da1b89,怀集音乐之声,https://lhttp.qingting.fm/live/4804/64k.mp3,URLError
+directory,835070cd-bf45-4e48-88a4-e9f9a0d7dd9e,CNR-1 中国之声,https://lhttp.qtfm.cn/live/15318317/64k.mp3,TimeoutError
+directory,960c341d-0601-11e8-ae97-52543be04c81,NTV Radyo,http://46.20.3.207/listen.pls,playlist with no working entry
+directory,3c807031-f9f0-4d60-b696-1482249cb74c,Radio Faaz,https://free.rcast.net/230792,HTTP 403
+directory,80a56515-a3d8-4e77-95a0-e88962dc0843,Rádio Moçambique Antena Nacional,https://node.stream-africa.com:8443/AntenaNacional,URLError
+directory,ab0cc7f6-df03-4923-ac83-f4a7d8c55916,国际新闻,https://lhttp.qtfm.cn/live/20500172/64k.mp3,TimeoutError
+directory,6f424852-4bf4-431e-a715-3fcb553095b3,CNN Indonesia,https://live.cnnindonesia.com/livecnn/smil:cnntv/chunklist.m3u8,URLError
+directory,d9b11ab6-74f0-4be0-a104-2e68c1ee3c4f,Radio Nepal,https://stream1.radionepal.gov.np/live/,URLError
+directory,96483438-0601-11e8-ae97-52543be04c81,Закарпаття FM,http://195.234.148.51:8000/;,URLError
+directory,94de57d1-542a-46b8-8e18-d97517d93f99,清晨音乐台,https://lhttp.qingting.fm/live/4915/64k.mp3,TimeoutError
+directory,90031247-7578-4cee-9c15-0265df3ab21d,Вести FM,https://icecast-vgtrk.cdnvideo.ru/vestifm,HTTP 404
+directory,96497781-0601-11e8-ae97-52543be04c81,Capital FM 92.4,http://streaming.softnep.net:8037/;,URLError
+directory,d3434153-afc3-4bdc-a98b-51ddca3990f1,. القارئ محمد أيوب ,https://qurango.net/radio/mohammed_ayyub,HTTP 502
+directory,24ed48da-4715-4bf9-b3fe-e14f8697cdb8,Sham FM,https://radioshamfm.grtvstream.com:8400/;,URLError
+directory,6b184db5-4f63-4ec1-9a59-8573675908a2,Эхо online,https://noasrv.caster.fm:10034/stream,URLError
+directory,96409a24-0601-11e8-ae97-52543be04c81,Maya Varna,http://rnmediagroup.com:10000/;,bad status
+directory,edefa7e1-4ec7-444a-973f-4aab360d5bda,"Радио ""Маяк""",https://icecast-vgtrk.cdnvideo.ru/mayakfm,HTTP 404
+directory,9d874da9-550c-4176-a595-8ee83e0c72bc,Yabiladi Chaabi Maroc,https://radio.yabiladi.com:8102/;stream.mp3,HTTP 401
+directory,9615bc71-0601-11e8-ae97-52543be04c81,Focus FM,http://live.focusfm.ro:8000/focusfmhigh.ogg.m3u,playlist with no working entry
+directory,168e0796-3b97-479c-949d-b1871ef07379,Bandit Rock,http://fm02-ice.stream.khz.se/fm02_mp3,HTTP 401
+directory,288d0219-4d05-4f5d-8b1d-671bb6c51733,安徽小说评书广播,https://lhttp.qtfm.cn/live/1951/64k.mp3,TimeoutError
+directory,00526b4f-47a3-432d-baca-f914c1273f0b,Cope Madrid FM,https://net1-cope-rrcast.flumotion.com/cope/net1-low.mp3,URLError
+directory,f93276cc-5c5d-4000-8587-2b7a3b89ec9c,indianlinkradio,https://indianlink1.radioca.st/;,HTTP 401
+directory,672121fa-a8fe-42a8-9b92-ae1fb76d0e8c,Ovación (620 AM),https://5c3fb01839654.streamlock.net:1963/ipradioovacion1/liveovacion1radio/playlist.m3u8,URLError
+directory,1cc29b79-7be3-11e9-aa30-52543be04c81,SBS Power FM,https://radiolive.sbs.co.kr/powerpc/powerfm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTcwNDIwMTAsInBhdGgiOiIvcG93ZXJmbS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjkwY2EyMjFlLWM3NzMtNGEyOC04M2VlLTI0NGMzOTgyOTRlMyIsImlhdCI6MTc5Njk5ODgxMH0.90g3JWoGy70gXaUnV7UC51ztkQnCjjvHnQ7wld5zTac,HTTP 403
+directory,72d365d7-782c-4eab-a938-7b49e1a0fe53,RPR1 Old School Hip Hop,https://streams.rpr1.de/rpr-hiphop-128-mp3,HTTP 429
+directory,171a0ff8-f186-11e8-a471-52543be04c81,- 0 N - Christmas on Radio,https://0n-christmas.radionetz.de/0n-christmas.mp3,TimeoutError
+directory,aa1c5537-b9ee-11e9-acb2-52543be04c81,NORA Oldie Stream,http://streams.norawebstreams.de/nora-oldies/mp3-192/streams.norawebstreams.de/,HTTP 429
+directory,d2dc2ec6-87a0-11ea-8a3b-52543be04c81,90s90s Clubhits,http://regiocast.streamabc.net/regc-90s90smain4920117-aacplus-64-9187460?sABC=6o1pn004%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.90f90f.qr&aw_0_1st.playerid=streams.90s90s.de&amsparams=playerid:streams.90s90s.de;skey:1797038084,HTTP 429
+directory,d5144a6e-50c3-4dfb-a555-a82ff7756e19,Radio One FM 91 Gwadar,http://cc.vmakerhost.com:8147/stream,URLError
+directory,57ccc89c-5665-411b-941b-46f41ca2bb93,sunshine live - Classic & Vocal House,https://stream.sunshine-live.de/vocalhouse/mp3-192/stream.sunshine-live.de/,HTTP 429
+directory,550f4b47-a545-4b1d-8c08-3b520c4db329,Studio Brussel,http://icecast.vrtcdn.be/stubru-high.mp3,HTTP 429
+directory,cab938da-32c3-485b-81ef-a56701cf33e1,Radio Pakistan Lahore ,https://whmsonic.radio.gov.pk:8026/relay?type=http&nocache=9,HTTP 401
+directory,963cf166-0601-11e8-ae97-52543be04c81,Klassik Radio - Klassik Dreams,http://stream.klassikradio.de/dreams/mp3-128/,HTTP 429
+directory,a9fc150a-579c-44b9-b8c1-6f0e972be3d2,Bandit Metal,http://wr03-ice.stream.khz.se/wr03_mp3,HTTP 401
+directory,9f746b61-16e5-4d0b-b9b9-5ff985ff85b1,AsiaFM亚洲经典台,https://lhttp.qingting.fm/live/5021912/64k.mp3,URLError
+directory,957804bb-ed53-4da1-9aa3-390a4a90559c,Rádio Cidade - Beira 105.2 FM,https://node.stream-africa.com:8443/RadioCidadeBeira,URLError
+directory,03d0db42-b62b-4cf6-9b5e-dd2ef47cd073,Syria TV - راديو تلفزيون سوريا,https://stream2.syria.fm/syriatv1live/syriatv_audio/icecast.audio,URLError
+directory,a0566f21-4513-11ea-a860-52543be04c81,Pure FM - 128,http://radios.rtbf.be/pure-128.mp3,HTTP 429
+directory,d0f270e4-4512-11ea-a860-52543be04c81,La Première - Bruxelles,http://radios.rtbf.be/laprem1erebxl-128.mp3,HTTP 429
+directory,2f869fa1-9f35-4ab3-a417-e8cef6880f48,Lugna Favoriter Stockholm,http://fm03-ice.stream.khz.se/fm03_mp3?,HTTP 401
+directory,ec84163e-cb4f-4b60-b62a-eb905c84dfdc,Auto Radio Kazakhstan,http://178.88.167.62:8080/AVTORADIO_192,URLError
+directory,53ec59f3-9b3f-41b3-b5d3-89fecf58ec78,济南故事广播,https://lhttp.qtfm.cn/live/1672/64k.mp3,TimeoutError
+directory,9d8e4e91-107a-4771-bf0f-e73786b5c2e6,Classic 21 80's New Wave,https://radio.rtbf.be/c21-80nw/mp3-128/me,HTTP 429
+directory,456dae04-eaee-4dc3-bb8c-038412e24d04,Rádio Máquina Instrumental,https://servidor29-2.brlogic.com:8578/live,URLError
+directory,961b4dd2-0601-11e8-ae97-52543be04c81,Chérie FM Martinique,http://2stream.dyndns.org:8000/cheriefmmq,HTTP 404
+directory,ad55f7ee-6c42-495f-9958-ed09dcbeced8,Ilayaraja Radio,https://psrlive2.listenon.in/ir?ah=0e81749e37789e5fb8c290926ce87e3f,URLError
+directory,962ca95e-0601-11e8-ae97-52543be04c81,"XHMORE ""More FM"" 98.9 FM Tijuana, BC",http://radio.cadenanoticias.com:8004/morefm989,URLError
+directory,6d83cb72-52aa-4b26-83ee-010d44e8ad2d,北京交通广播,https://lhttp.qingting.fm/live/336/64k.mp3,URLError
+directory,74d0f536-d32d-4d76-88be-2fc0dff8c706,Studio Brussel - Vuurland,http://icecast.vrtcdn.be/stubru_tgs.aac,HTTP 429
+directory,5357dc24-46cc-4671-9b55-26b811820c6c,ECO99FM,https://eco-live.mediacast.co.il/99fm_aac,URLError
+directory,f8997dcf-168b-11e8-ae97-52543be04c81,RTBF Tarmac,https://radios.rtbf.be/tarmac-128.mp3,HTTP 429
+directory,6a4e16db-a938-4288-afc5-d5779e4ae035,Prensa Latina - Agencia Informativa Latinoamericana,https://cdn4.onstream.audio:9267/stream?download=false,URLError
+directory,964b5b88-0601-11e8-ae97-52543be04c81,RTBF Pure FM,https://radios.rtbf.be/pure-64.aac,HTTP 429
+directory,708b0757-a13b-42d5-adef-65aa6d459f7d,Ritoque FM,https://archi-us.digitalproserver.com/ritoquefm_aac,HTTP 404
+directory,960feb0d-0601-11e8-ae97-52543be04c81,Radio Opole,http://dab.radio.opole.pl:8070/1,HTTP 502
+directory,7ec3c060-af4c-4a23-9ac2-358b35f76c72,Klara Continuo,http://icecast.vrtcdn.be/klaracontinuo.aac,HTTP 429
+directory,0b42d20d-3351-4005-82bb-21a0de5b1233,塞浦路斯中文广播,https://cdn.istoikona.com/ccnradio/ccnradio/icecast.audio,URLError
+directory,fdc4660c-c569-4247-852c-05a00f331a18,广东城市之声,https://lhttp.qtfm.cn/live/469/64k.mp3,TimeoutError
+directory,42a4db83-741f-49f4-892f-79776d35f8b4,Los 40 classic,https://22543.live.streamtheworld.com/LOS40_CLASSIC.mp3,HTTP 403
+directory,a75cb53a-cb43-486c-9e58-443fdfaaa081,talay 90.25FM,https://stream.talay.asia/talay,URLError
+directory,66b95d12-443d-4304-92cb-0efffd111b65,Tv24,https://turkmedya-live.ercdn.net/tv24/tv24_720p.m3u8,HTTP 404
+directory,40dfa430-7988-4b02-ae1b-ce5fe8b5aad3,Bandit Classic Rock,https://wr11-ice.stream.khz.se/wr11_mp3,HTTP 401
+directory,49b761c3-0564-4501-857f-f1ee6831b387,Star FM,http://fm05-ice.stream.khz.se/fm05_mp3,URLError
+directory,cf7861e6-bd17-11e8-aaf2-52543be04c81,Dfm rtv int160k,https://stereo.dfm.nu/,URLError
+directory,0c2da55a-4ea0-45a6-b3a9-b8281dca1b2f,上海经典音乐广播 FM94.7,https://lhttp-hw.qtfm.cn/live/267/64k.mp3,URLError
+directory,0d3a2fd0-4c71-46ee-8700-2686fb699307,"RIX FM 106,7",https://fm01-ice.stream.khz.se/fm01_mp3,HTTP 401
+directory,5f3701e9-3403-4a81-b6aa-5504c1da210c,aakashvani,https://audio-edge-fvq45.ams.d.radiomast.io/3ccc1156-fcf8-4ba7-9a0c-28e3a465e1ae?listening-from-radio-garden=1607152226837,URLError
+directory,a9302edc-854d-4e6a-bee1-d6799665bc56,რადიო ობიექტივი (Radio Obieqtivi),https://nue01-edge01.itdc.ge/fm-obieqtivi-105.1/mono.m3u8,HTTP 502
+directory,0fc4a565-7909-11ea-8a3b-52543be04c81,Zakarpattya FM 101.9,http://195.234.148.51:8000/stream,URLError
+directory,f3e1b20f-c985-4671-9987-7d16eeb45d23,192 Radio Veronica,http://server-14.stream-server.nl:8030/,HTTP 503
+directory,d760d539-d556-4571-94c6-f15935c35635,Radio Firat FM 87.3,https://anadolu.liderhost.com.tr:10912/live,URLError
+directory,19f6670a-7d9f-4c71-af22-c112f7fee450,CBS 파워라디오 [Music FM],https://lhttp-hw.qtfm.cn/live/15318233/64k.mp3,TimeoutError
+directory,5469196d-3ed8-4228-9d44-5dac3c6144f2,Rádio Maroca,https://server03.srvsh.com.br:6844/,HTTP 401
+directory,4443ae26-5dba-4080-aa72-d801aeaf7c27,广东南粤之声,https://lhttp.qtfm.cn/live/470/64k.mp3,TimeoutError
+directory,fd63371f-2620-49ee-88ef-6e2ddfe5b86f,Radio Energy Cugir,https://sonicssl.namehost.ro/8790/stream/;,HTTP 401
+directory,ce8350cc-19aa-479f-886d-a5260816469b,Peace FM,https://peacefm-atunwadigital.streamguys1.com/peacefm?amsparams=playerid%3ASGplayer%3Bskey%3A1611468493100%3B&awparams=playerid%3ASGplayer%3Bplayerid%3ASGplayer%3Bplayerid%3ASGplayer%3B&us_privacy=1YNN&us_privacy=1YNN&us_privacy=1YNN,HTTP 502
+directory,05e3dfae-889b-4583-81d9-93fe1a9116b4,Indian link radio,https://indianlink1.radioca.st/,HTTP 401
+directory,55594c6e-bd3d-42ac-ab88-edc155ba303f,Rádio Dance Music Anos 2000,https://cloud1.cdnseguro.com:2190/;,HTTP 502
+directory,e0e2a64e-3ec4-4da4-8aec-a4aa7b502163,Disco 54,https://wr15-ice.stream.khz.se/wr15_mp3,URLError
+directory,1bca74bf-82e7-4631-87b6-1e96be3bae43,SOUND UP STATION NFRS,https://stream2.rcast.net/70945,HTTP 403
+directory,a8844c80-df19-4867-91e7-35dfbcb8a311,Saudi TV English,http://104.7.66.64:8010/;?icy=http,too little audio
+directory,2d106b56-62e5-4ced-8a5f-9f57721f760a,Star 80's,http://wr02-ice.stream.khz.se/wr02_mp3,HTTP 401
+directory,f71a0ebf-441e-4c7e-9374-219fe943e26a,BTV生活伴音,https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv7_1/index.m3u8?adapt=0&BR=audio,URLError
+directory,fa0f560a-e7f4-4918-b02d-d61a740b075e,Soul Classics,https://wr08-ice.stream.khz.se/wr08_mp3,URLError
+directory,371d5d59-7fec-49fc-a565-d5d420b569e8,Prime 100.3,http://s20.myradiostream.com:6738/;listen.pls,playlist with no working entry
+directory,02719dca-8500-11e9-aa30-52543be04c81,深圳生活广播,http://lhttp.qingting.fm/live/1273/64k.mp3,TimeoutError
+directory,8c04d491-82a5-462b-9856-12182c5c99e6,BTV文艺伴音,https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv2_1/index.m3u8?adapt=0&BR=audio,URLError
+directory,c4ce2d9f-7df8-4a3b-b456-f337d6afd98a,广州市番禺区广播电台,https://lhttp.qtfm.cn/live/20212427/64k.mp3,URLError
+directory,366b62b4-7a96-4bbf-b679-f0968fc8157e,BTV财经伴音,https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv5_1/index.m3u8?adapt=0&BR=audio,URLError
+directory,3ca6ceb6-c394-4b44-b151-6f5add5cd100,Cadena Ser +,https://27953.live.streamtheworld.com/CADENASER_ALT1AAC.aac,HTTP 403
+directory,052a66ef-bcd1-4acf-a736-edcbad6bf1b5,安徽交通广播,https://lhttp.qtfm.cn/live/1949/64k.mp3,URLError
+directory,a6c531c9-74a0-4f92-b122-f4b3ffab4563,Auto FM汽车联播网,https://lhttp.qtfm.cn/live/15318569/64k.mp3,URLError
+directory,962cf025-0601-11e8-ae97-52543be04c81,Radio 7,http://stream.radio7.lv:8024/Radio7,URLError
+directory,c94ad96a-be86-4f2d-9b99-cfb5f709a1fc,Observatorio OGDI Guatemala,https://radio.forensedigital.gt:8000/stream,URLError
+directory,5e0e6435-0103-4667-9ee5-342e98c4a7f0,Viva FM 95.3,http://s17.myradiostream.com:8742/;listen.pls,playlist with no working entry
+directory,6a33a3ec-9ec1-49d7-a0b4-0c539ca83b5d,衡水交通评书广播,https://lhttp.qtfm.cn/live/5021940/64k.mp3,TimeoutError
+directory,1bb4cb7b-7cbd-4d0d-98de-efb8dd42f857,海上财经,https://lhttp.qtfm.cn/live/20500170/64k.mp3,TimeoutError
+directory,76b72808-097a-4777-91db-6641628e2c34,塞浦路斯CCN欧洲中国平台,https://cdn.istoikona.com/ccnrtv/live/playlist.m3u8,URLError
+directory,0fc7173f-5106-4c47-9156-621124fb0803,SBS Love FM,https://radiolive.sbs.co.kr/lovepc/lovefm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTcwMjg5NDQsInBhdGgiOiIvbG92ZWZtLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiNjZkZTVmZGQtMWQ3Yy00YjMwLTgyODQtN2RjMzQ4MDhlMDA0IiwiaWF0IjoxNzk2OTg1NzQ0fQ.639t0k81Qzy-kA4iuXDmSWkC4KYZh7vGdt51MoXsXTQ,HTTP 403
+directory,b77045b4-f44d-4a49-aed7-3aeb0cc02cbc,湖北经典音乐广播,https://lhttp.qtfm.cn/live/1296/64k.mp3,URLError
+directory,f61444a1-6bbf-4aa5-acce-b4fa8b16052b,Radio centras,https://transliacija.rc.lt/rc128.mp3,URLError
+directory,2fb2daa2-7271-4b9d-a3f2-31a3598829df,아리랑모바일방송,https://lhttp.qingting.fm/live/5022144/64k.mp3,URLError
+directory,e62533b7-b404-433e-a388-26c5fc519002,安徽音乐广播,https://lhttp.qtfm.cn/live/1947/64k.mp3,URLError
+directory,3937fafd-c085-4df4-80a0-ef320443a99a,Hacker por Cristo Network,https://radio.forensedigital.gt:8010/stream,URLError
+directory,ee1fe0bb-7cd5-4834-bb8f-ac0f9cd88656,unity101,https://ssl.canstream.co.uk:8701/live.mp3,URLError
+directory,f0bf6f91-1a6c-4bff-9739-0f578eede6f3,Radio Maquina no Rock,https://servidor20-4.brlogic.com:8582/live,URLError
+directory,77de2fb1-b976-4c74-92db-c05132a96521,Dil FM UK,https://my4.radiolize.com/radio/8110/radio.mp3,HTTP 502
+directory,d5644326-77e9-4c6a-9444-b1dc636ce8e8,Star 70's,http://wr10-ice.stream.khz.se/wr10_mp3,HTTP 401
+directory,bcab3194-d497-453f-b3ac-644724a18345,台山電台,https://lhttp-hw.qtfm.cn/live/5022062/64k.mp3,URLError
+directory,d8b624b1-e5d7-11e9-a96c-52543be04c81,Radio HIT Iasi,http://live02.radiohit.ro:8000/hit.mp3,URLError
+directory,9624977c-0601-11e8-ae97-52543be04c81,Radio Chann Pardesi,http://mehramedia.com:8021/;,bad status
+directory,09d32090-d718-4168-8720-ea4517e3481e,Rádio CBN Campinas 99.1 FM,https://8214.brasilstream.com.br/stream,HTTP 404
+directory,40e31aa5-7f90-44be-b290-6ea6cb44f0e6,RFM TOCA PORTUGAL,https://27793.live.streamtheworld.com/RFM_PORTUGALAAC.aac,HTTP 403
+directory,a23c9edb-a2f1-41b1-9619-b2dbf7a219ed,Вокалоид радио (Vocaloid Radio on mikupa.ru),http://aska.ru-hoster.com:8093/mikuparu,URLError
+directory,9632fa79-0601-11e8-ae97-52543be04c81,Globus Guld,http://stream.wlmm.dk/;,URLError
+directory,99a740fa-ae76-4c55-9359-dac5db58f1a5,花都人民广播电台,https://lhttp.qingting.fm/live/1263/64k.mp3,TimeoutError
+directory,f5a6fd33-479e-4953-94f4-712c5234695d,Ellada 94.3,https://stream.ellada943.gr:10198/radio.mp3,URLError
+directory,d2c27710-48c0-4a5a-8ed7-b5e127cdcde2,WRPG-DB Pura Gracia,https://15113.live.streamtheworld.com:443/SAM05AAC459_SC,HTTP 404
+directory,f422a504-8c0d-49ed-a9d3-bcefbe9a7e21,Araz Supermarket Radio,http://5.191.241.101:8000/arazmarket,HTTP 404
+directory,81cbbe74-985e-41c5-b6af-6ee9ce8bbd94,Gaiteros de Guatemala,https://radio.forensedigital.gt:8030/stream,URLError
+directory,cf96e35e-bced-4ec2-a0c9-64f134a62cf1,Lemon 88.8,https://cast.streams.ovh/sc/radio888/stream/,HTTP 401
+directory,ccf9fb9f-e1e9-4093-9f7e-f8a484de1c26,Mareb Radio,https://radio.al7eah.net/8034/stream,URLError
+directory,93689afc-0086-44b7-9bc5-0a213f0042db,增城人民广播电台,http://lhttp.qingting.fm/live/20211702/64k.mp3,TimeoutError
+directory,f76bf184-ffc6-402b-9066-c96544b7867d,Radio Pichincha,https://icecast.radiopichincha.com/radiopichincha,URLError
+directory,bd561679-5317-4a66-8393-c6f06970792d,Yarmouk University FM,https://yufm.yu.edu.jo/broadwave.mp3,HTTP 503
+directory,fc939579-455a-4593-9e0d-ee9df38f5c2f,Radio Jambo,https://radiojambo-atunwadigital.streamguys1.com/radiojambo,HTTP 502
+directory,4f0fe0f4-1bb8-47ed-8235-e5896f650f4c,Bravo Supermarket Radio,http://5.191.241.101:8000/bravo,HTTP 404
+directory,f0fea9e7-4fa8-4b92-bb0f-ab66bc68c31e,Nevada Talk Network,http://us2.maindigitalstream.com:7200/stream,URLError
+directory,09e088be-6105-477d-b225-61f2fa2dc689,Radio Stereo 99 - Bagua Grande,https://sechin.grupocentroserver.com/radio/8300/radio.mp3,URLError
+directory,6a26ca98-58b4-4127-8c3d-869564bc672c,Star 90's,http://wr12-ice.stream.khz.se/wr12_mp3,HTTP 401
+directory,4e02efbc-cee6-46b2-9f70-ca24c70fbf0b,aasmanradio,https://aasman_radio.ice.infomaniak.ch/aasmanradio.mp3,URLError
+directory,e2e82c41-96fc-422f-a982-9523a0038201,NixxFM,https://mediacp.shoutcastradio.nl:8002/NixxFM.m3u,playlist with no working entry
+directory,e2e83370-1d1b-4cb9-a9ef-168a50b5c900,Radio Shanson,https://cast.brg.ua/newshanson_main_public_mp3_hq,HTTP 404
+directory,0da6e2d4-6734-4947-b737-b8c87caaad79,amorfm,https://amorfm_192.streampartner.nl/stream,URLError
+directory,45ae78d9-f03e-4eac-a17a-6416491edad9,Radio Veseli Bosanac,http://opportunity.shoutca.st:8038/,URLError
+directory,44a503e9-9663-4cbd-b4d2-6c1cd6bdf4b7,DJFM DANCE,https://cast.brg.ua/djfmdance_main_public_mp3_hq,HTTP 404
+directory,4dbf247c-52c0-44e8-bf5f-f9803f401fbd,107 FM Tatuí,https://f108.fabricahost.com.br/107fm?f=1796996823N01M9JNPY85WTFN1DR3RVW4CKXR&tid=01M9JNPY85BZSZ3F89ER2ATRJE,HTTP 401
+directory,dc4fba7e-98d9-4e67-92c8-e69bdc071ce6,Radio Nacional del Perú,https://cdnhd.iblups.com/hls/0773874174fd4eba8bb9eff741d190dc.m3u8,URLError
+directory,40ed722f-e71e-44b3-b5f4-e1230f1ee4d8,Radio dardimandi,https://nue01-edge01.itdc.ge/fm-dardimandi-97.1/index.m3u8,bad status line
+directory,cb45bd69-ec15-4fe2-8a6f-0af262fb2aad,JTV 매직FM,https://61ff3340258d2.streamlock.net/jtv_radio/myStream/chunklist_w111659793.m3u8,URLError
+directory,c9fb32cf-618b-433b-8abe-964617d3d989,Ran FM,https://a3.asurahosting.com/listen/ranfm/radio.mp3,URLError
+directory,f8148ba1-c5b5-4c3e-8726-efeae27880d6,Rahat Supermarket Radio,http://5.191.241.101:8000/rahatmarket,HTTP 404
+directory,3f589db8-fb66-4d2a-b4d9-03a8bece9b7e,RIX FM Fresh,https://wr04-ice.stream.khz.se/wr04_mp3,HTTP 401
+directory,99c828d5-f2dd-4314-9984-03ca68fe43e0,BandNews BH,https://cdn-web.tunein.com/assets/media/blank.mp3,too little audio
+directory,817d37ef-474f-4072-bc48-8619eedafd97,Dansbandskanalen,https://fm09-ice.stream.khz.se/fm09_mp3,HTTP 401
+directory,4b089827-c6e2-44d7-8689-00c47c9d8650,Power Club,https://wr06-ice.stream.khz.se/wr06_mp3,HTTP 401
+directory,587dbed3-67c8-11ea-be63-52543be04c81,Campina FM,http://cast61.sitehosting.com.br:9962/live?1583625618600,HTTP 404
+directory,450228f9-dff3-4924-aff1-d637135551aa,One Radio,http://cdn.voscast.com/resources/?key=249f148a69ad7268c63c10098840e4d6&c=wmp,too little audio
+directory,0cb269e7-39ef-4904-b479-684791e744f1,Radio XL 1296,https://xlradio.co.uk:8000/,URLError
+directory,1947ae46-4d71-4f76-8dfd-53ebfdff4e53,Πόλις 99.4,http://s2.e-resellers.gr:8020/stream?type=http&nocache=103230,HTTP 401
+directory,46d201ed-c61c-4a54-8c07-6a837f6014dc,Radio Goldies,https://s10.streamingcloud.online/stream/13664,HTTP 502
+directory,ec87d8d3-757c-41cd-b7de-c313adbc0f84,Fırat FM,https://anadolu.liderhost.com.tr:10912/;,URLError
+directory,fb5a5ee0-e612-4a2a-ac84-1a1abe24b8c4,MBC FM4U,https://minimw.imbc.com/dmfm/_definst_/mfm.stream/playlist.m3u8?_lsu_sa_=64E1C21953E73B14E54195D138E16243851D37E59B04C2193F6065a416AC34A676a103753C525A4230753F11DCb6C1A5DC36038C9C5DC6A0750C5B07D990724BA1DA9BDDC67D25A1B77EA63C83EDA4E480F5E6E7AC64A8C6EFA35394B83C93A5F0EFF95F18107D70BEBBB14977AC173D,HTTP 400
+directory,a071f06e-e7a2-4379-b9c9-3ca331f1db48,Jovem Pan FM - Blumenau - SC,https://f108.fabricahost.com.br/jpblumenau?f=1797004148N01M9JWPG5JHX0WSRTY4R4AT60D&tid=01M9JWPG5J9T91814A6W4TTJG6,HTTP 401
+directory,bb749e5f-7f10-43a1-a5ec-bf723d9e54bf,DesiZone Radio,https://www.desizoneradio.com/relay1,HTTP 401
+directory,bb43694b-89ba-4ec6-a947-7e2406a0bf63,Asia FM 106.9,https://lhttp.qingting.fm/live/20071/64k.mp3,TimeoutError
+directory,950a73c1-5be8-4e99-b525-1f969e8daafe,"Rádio Ecológica FM 98,7 Mhz (São João Del Rei - MG)",https://server06.srvsh.com.br:7440/stream,URLError
+directory,087bbce7-9fc7-48f3-9f8b-1b1109852108,Радио „Епархийски глас“,https://radio.mitropolia-sofia.org:7610/stream,URLError
+directory,b78c2dd2-2812-4ce5-8ff4-87fdd08779cb,Hardcore Power Radio (2nd server),https://loa.beheerstream.nl:8012/stream,URLError
+directory,223e9062-c8a2-45ee-b6b9-c10f4be1fff0,"Radio Energy Cugir - 87,9 FM",https://sonicssl.namehost.ro/8790/stream,HTTP 401
+directory,ce877b75-fbb5-4b67-a39c-707e59ab38cc,"STAR FM 107,1",https://fm05-ice.stream.khz.se/fm05_aac,HTTP 401
+directory,281707a2-71da-46a2-b4c2-35a338892be7,四川民族广播,https://lhttp.qtfm.cn/live/1115/64k.mp3,URLError
+directory,7ff4a334-50ab-439a-ba82-47a3c2dd0082,Radio Plai,https://stream.radioplai.md/live,URLError
+directory,cd3c305e-7058-482f-97f0-f3362a60972d,Radio Puls Luxembourg,https://uk1.listen2myradio.com:2199/listen.php?port=8312&type=s2&mount=/stream,too little audio
+directory,d34b5dd2-a09e-46da-838c-342c96d7d011,新疆维语文艺广播,https://lhttp.qtfm.cn/live/20639/64k.mp3,URLError
+directory,a72d9bd0-86b9-4450-8958-c53688e1e956,"RIX FM 106,7",https://fm01-ice.stream.khz.se/fm01_aac,HTTP 401
+directory,4a8e1e3e-a125-4183-a66d-e747a8ddb9fe,Computer Forensic Radio,https://radio.forensedigital.gt:8020/stream,URLError
+directory,9dcba396-552f-4c58-b9aa-347696843400,新疆哈语广播,https://lhttp.qtfm.cn/live/1908/64k.mp3,HTTP 404
+directory,90fc5942-0bd5-4743-9184-d6c93ac7f08d,SINAI WORKSHOP,https://radio.forensedigital.gt:8070/stream,URLError
+directory,6f7d90ee-8ff0-4a80-8129-10c8eadf187a,Radio X,https://stream.radiox.sk:8443/mood.mp3,URLError
+directory,747fb7f0-2177-404b-8cb1-ec6f1b739622,Criollisima GT,https://radio.forensedigital.gt:8060/stream,URLError
+directory,700aa831-d975-4de1-a7ec-99b79afacf6e,Momó Rádió Mese,https://stream.diazol.hu:7092/mese.mp3,URLError
+directory,5f23a96a-afda-40b4-881f-fef95d0328e5,Mars FM Uzbekistan,https://marsfm.uz/stream.php,HTTP 503
+directory,b80cca75-05ce-4dce-b097-a188e21ce5a8,广东新闻广播,https://lhttp.qtfm.cn/live/1254/64k.mp3,URLError
+directory,fb7bf67a-71da-4254-87ce-ffcca66cdfe8,BBC World Service English,https://www.hamropatro.com/api/radio/stream/5639388954361856,HTTP 403
+directory,9030dc2d-5d4a-4a9e-9323-22e4f163b0d2,Radio Celje,https://stream.rgl.si/Celje,URLError
+directory,36fb00ed-0774-41c1-a8fb-9e13cef330c9,FM Vale Verde,https://f108.fabricahost.com.br/fmvaleverde?f=1797013192N01M9K5AFJZSMRTDSWG23GY1YTK&tid=01M9K5AFJZ7H2X2BA8R0TMWNM0,HTTP 401
+directory,e46cc843-dd5c-4b16-8fc7-ff87113c01a3,Momó Rádió,https://stream.diazol.hu:7092/zene.mp3,URLError
+directory,bdf335ca-9c7d-43f9-9564-77bcf9092a33,阳江综合广播,https://lhttp.qtfm.cn/live/15318429/64k.mp3,URLError
+directory,38b5da3e-1859-47f3-9fb3-38e34741a84a,CPBC,https://cdn-radio-seoul.cpbc.co.kr/cpbcseoul/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTcwNjI1NDMsInBhdGgiOiIvY3BiY3Nlb3VsIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiIzYTgwNGFmOC1kMjk4LTRiZWYtYTJkNi01MTA1N2E1Yjg5MmIiLCJpYXQiOjE3OTcwMTkzNDN9.Dre47jYCqWMiK---KV3Jap9qIemuSnKQOZKOIZA6yTM,HTTP 403
+directory,b8a06157-46d6-4295-a3b7-a5de57b15ec8,Radio Super Pucallpa,https://sechin.grupocentroserver.com/listen/mi_super_radio/radio.mp3,URLError
+directory,0db29eac-2354-4cd6-8fcc-1810993bce03,Musirama FM 92.1 MHz ZYC709 (Sete Lagoas - MG),https://f100.fabricahost.com.br/musirama?f=1797016967N01M9K8XP65QAT4X3QRAXTSRQ7H&tid=01M9K8XP65K9V0FMR90RDKSJP1,HTTP 401
+directory,1a1ade69-4796-4185-9793-ea9ca970ce02,Köroğlu FM,https://yayin.turkhosted.com:6068/stream?/;stream.mp3,HTTP 401
+directory,19fa202f-4045-4bce-a544-588e3683a0f9,Radio Aparat,https://stream4.rcast.net/72355/,HTTP 403
+directory,698c1427-ca23-4940-910d-75af1b17e76c,Nepali Radio Network,https://www.hamropatro.com/api/radio/stream/560,HTTP 403
+directory,ae8a8b9d-2e79-4ac1-b7d0-9118901fa063,Pure Rock KNAC.COM,https://stream.rcast.net/71987,HTTP 403
+directory,06ce87dc-6360-4120-a0ba-fc3e59c29577,Internet Radio Pingvin,https://uzivo.radiopingvin.com/domaci1,URLError
+directory,e0d70b08-c9a1-435f-92ff-e39010b09641,潮州戏曲广播,https://lhttp.qingting.fm/live/4595/64k.mp3,URLError
+directory,964c645f-b08b-4bd3-99e9-9f13c721ccbb,Rádio Noroeste Fm Santa Rosa RS,http://paineldj5.com.br:12222//listen.pls?sid=1,playlist with no working entry
+directory,65beccff-268e-401e-8dda-d8147a398c5a,Radio Otava,https://radiootava.trefcon.cz:8889/radio.mp3,URLError
+directory,f5bb8e71-3333-4468-9cab-70389a9cf45b,Cultura FM 95.1 Mhz (Uberlândia - MG) (ZYC697),https://8040.brasilstream.com.br/stream,HTTP 404
+directory,306a62ba-58c5-4eec-bc21-d5a8718ac458,(93.0) IGDIR FM,https://yayin.yayindakiler.com:4158/;,URLError
+directory,1dc4dfd4-a8fb-4e76-a339-9fcb478c5769,Chifuru!,https://157.254.194.202/stream/nanahira@256,URLError
+directory,8df48ad2-62ab-421d-828e-7a13e0499c77,Infovojna,https://stream1.infovojna.com:8000/live,URLError
+directory,c3972aae-b462-4de9-a054-2ffe7b5f19c2,新疆蒙语广播,https://lhttp.qtfm.cn/live/1903/64k.mp3,URLError
+directory,eb78a0e8-2ec8-419d-9c2b-65b93b9b3875,MBC 표준FM,https://minisw.imbc.com/dsfm/_definst_/sfm.stream/playlist.m3u8?_lsu_sa_=69F1D41F033D3E64D240054A3521544A350E34953D0FC26135F015a986993F36F5a103CE3E322D4240DB31E189bE815529B8C8B9E20A790831D0B0E118B098DF8429CFF21FE86D40C501E1D8163BB212984111C5B48FD3FAB9AFA8E6CEE7BE0A45927505A4F04EB0B2BE37B1F2AA2FCE,HTTP 400
+directory,56c62239-98df-4e2e-88ee-014898cf65f6,KN Music TV,https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8,HTTP 403
+directory,63dd97f0-3760-4cbe-a166-e07d90de6b43,La Q San Luis Potosí 95.7 FM,https://la-q.b-cdn.net/stream,HTTP 404
+directory,e6784de4-a19a-4883-9f1e-3d3259fc726b,TimiBanat -Populară,https://streaming12.elitecomunicacion.es:8096/stream3,URLError
+directory,51ed1268-f5f2-48cf-8b8c-529f2a872384,Halkın Sesi Radyo,https://halkinse.80.yayin.com.tr/;,HTTP 403
+directory,81c9a275-e0c1-4faa-bdb9-cd3d548c5a22,Радіо Магніт,http://176.67.8.31:8000/stream,HTTP 404
+directory,fd68e3ca-2d7f-4650-a6a1-fca0ff04b23e,AIR Ujjain,http://air.pc.cdn.bitgravity.com/air/live/pbaudio233/playlist.m3u8,HTTP 404
+directory,f8b465a0-0be6-47e1-bc79-fc4b93f4e90e,Smart Radio -Smart on Soundtrack,https://web.smartradio.ro:8443/smartsoundtrack,URLError
+directory,815ffc44-61f6-4a5d-ab94-94b1fb53be98,德宏综合广播（民族语）,https://lhttp.qingting.fm/live/5021850/64k.mp3,URLError
+directory,5538ea54-668e-480b-a4d1-5992732f8d6a,Бізнес Радіо,https://cast.brg.ua/businessradio_main_public_mp3_hq,HTTP 404
+directory,32ba80ca-88cb-42fb-b1c0-7e306ba3829f,Miranda 100.1 FM Stereo,https://sp.wnetserver.com:7052/stream,HTTP 404
+directory,a13e6834-cb4c-423d-912b-d8b25962b88b,Elmari Kuld,https://le11.euddn.net/d15d071d4f73afad16807c29a8cfe7447ef9fb6dc8928de64be3300e8ca0f3ca5c5b547137da3e2640917468e13ac1d7701b052f6ec9a2a3e207246d31ad7e936db6e1331b35e581cf1c988b303c617e81caf69b44a4afdcaceb809a218d0a9dd4aec230d75e57587a911bdb0faaaaa126ba9f040b7014729c340e2ab241ccfc0af5a1112d14756b8f322bf7a153eace53f699eeebaffdff8ab7ca1c91e4b2505f8f7dee05e2d8150305addddea91bd3/elmarikuld.aac,URLError
+directory,f84673dc-578a-4235-8a90-8f375a1dc744,江门综合广播,https://lhttp-hw.qtfm.cn/live/1282/64k.mp3,URLError
+directory,5db68369-ef74-4e1f-87dc-1f2a0f630c24,Sompa 93.1FM Kumasi,https://sunny-radio-server.cloud-ip.cc/radio/sunnyradio?t=1782488511159,HTTP 404
+directory,e4c8f530-3425-47d8-a834-ff45ce153cf5,潮州交通音乐广播,https://lhttp.qingting.fm/live/4594/64k.mp3,URLError
+directory,6de3c1a3-3cb4-4246-9f80-ecc227b237b3,Sørlandsradioen,https://nettradio.sorlandsradioen.no/sorlandsradioen_hq,HTTP 403
+directory,135c2f61-022d-4bfd-8300-14ac06e8a063,Rádió GaGa Marosszék,https://a3.my-control-panel.com:6660/radio.mp3?1709995925,URLError
+directory,a2d61d9a-9ddd-4838-8d4a-ed950c48d861,Göl Radyo,https://28553.live.streamtheworld.com/SUPER_FM_ITUNES.mp3,HTTP 403
+directory,5baebcb0-15c1-4562-b4f8-4219b32cea5d,Radio Rainbow,https://wr20-ice.stream.khz.se/wr20_mp3?platform=web,HTTP 401
+directory,e81b2a46-e756-4aec-9795-ff3d2c109d1d,TimiBanat -Eurodisco,https://streaming12.elitecomunicacion.es:8102/stream3,URLError
+directory,57daa244-452f-4d35-8bc7-ac117e23c4d0,Radio Annapurna Nepal,https://www.hamropatro.com/api/radio/stream/34,HTTP 403
+directory,0386deca-1ef2-41cd-aae2-0bfdd8dcd6aa,Radio Salut Catalunya,https://51.38.57.199:9001/stream,URLError
+directory,0e70fd09-2116-4571-b010-9c577c8638bf,BSJ,https://bsj.lucasmultimedia.com:8002/stream.ogg,URLError
+directory,bb442cc4-7a62-4232-9103-e051b6b3ca04,Radio Marca La Coruña,https://27793.live.streamtheworld.com/RADIOMARCA_CORUNA.mp3?dist=radiomarcaweb,HTTP 403
+directory,bdc5ea78-cd94-4408-884e-34fd64647dcc,Makie Max Radio,https://eu4.fastcast4u.com/proxy/makiemaxradio?mp=/1,HTTP 503
+directory,14e56432-1b64-4bc4-b9aa-a7c5d4bfe00b,Radio Top Milenium 91.5 FM,http://sonic.host-live.com:8398/stream,HTTP 404
+directory,88e2eb2e-19ba-4f61-90c1-2559361166cd,Chitwan Radio Network,https://www.hamropatro.com/api/radio/stream/123,HTTP 403
+directory,7ae42e14-2fa1-4d00-8c4d-0820a1f45421,Smart Radio -Smart for Christmas,https://web.smartradio.ro:8443/smartforchristmas,URLError
+directory,1a797814-993b-45e1-b93b-54ee56cf86e2,Sumiran FM,https://www.hamropatro.com/api/radio/stream/5132813491765248,HTTP 403
+directory,5d02bd90-30b7-496b-8827-697778713074,Bhorukawa FM,https://www.hamropatro.com/api/radio/stream/5638075348680704,HTTP 403
+directory,0ed0b12c-4102-4607-b99b-a596b3b3bea1,Radio Appolo,https://loa.beheerstream.nl:8004/stream,URLError
+directory,12ced942-05bd-4cab-bbe0-afbd16936388,Amigos de Cristo Web Rádio ,https://server06.srvsh.com.br:6856/stream,URLError
+directory,dd992c1f-50f0-417b-af12-ccb886a9d399,Radio Dobrogea,http://stream.arhivaradiodobrogea.ro:7000/dobrogea.m3u,playlist with no working entry
+directory,f37d14a2-bfc9-4a72-b51d-7f0bf7af064f,ZENITH FM SALATIGA ,https://i.klikhost.com:9616/stream,HTTP 401
+directory,8620f316-926d-4696-ba8a-90294c9612e2,Nepali Online Radio,https://www.hamropatro.com/api/radio/stream/1754975892132,HTTP 403
+directory,d8764a21-8dc3-453b-89d3-70671f691555,24 Nepali Online Radio,https://www.hamropatro.com/api/radio/stream/5648733377134592,HTTP 403
+directory,f4a8e480-4bf9-4e3d-8341-171ebfee1c4f,化州融媒体中心综合广播,https://lhttp-hw.qtfm.cn/live/15318689/64k.mp3,TimeoutError
+directory,6b640433-b72e-4eae-aa2d-f1ee19a9374d,90s 3nergy,https://s11.ssl-stream.com:8807/stream,URLError
+directory,de6bb5c4-c331-41c6-b167-e8ec2d09c35d,Bhojpuriya FM,https://www.hamropatro.com/api/radio/stream/64,HTTP 403
+directory,a2bd39a4-986a-40b6-87bd-8d11177a058f,MUZZONE RADIO,https://stream4.rcast.net/74046,HTTP 403
+directory,57c2deff-87fe-4fe4-94f2-bab1126dfe3e,Radio Tirso Libertaria,https://giss.tv:666/tirsolibertaria.ogg,URLError
+directory,e466a33f-cb76-485a-a299-bb767764a323,赤峰蒙语广播,https://lhttp-hw.qtfm.cn/live/1897/64k.mp3,URLError
+directory,84554245-69c3-4e7d-a1ef-681b7bb79120,Scansat Radio (Scandinavian Satellite Radio),https://stream.rcast.net/67165,HTTP 403
+directory,f4813a7c-cff3-4f60-b169-7fa06f52d950,古都電台,http://n03.rcs.revma.com/8bpxy9a122hvv,not audio (text/html; charset=utf-8)
+directory,651e880f-e7a1-40fc-8f53-33e9360a00df,Pro Balkan România -Brăila,https://radio.sonicpanel.ro/8102/stream,not audio (text/html)
+directory,cbeb2f38-5283-4663-98ef-f26ab2356ca1,Ecclesia Radio,https://loki.mental-media.gr:8038/index.html,URLError
+directory,fa2d9d39-8d60-4824-baf7-f504cbf43b6a,Synchronize Radio,https://streaming.shoutcast.com/synchronizeradio,HTTP 404
+directory,256cd8a9-9a8c-4f1d-a945-37d1d33d2954,Nepal Network,https://www.hamropatro.com/api/radio/stream/5092732051652608,HTTP 403
+directory,5871af84-4d0c-4ddf-94d3-b3866c7ed9ba,Nex Hits,https://nexhits.net:8050/stream,URLError
+directory,174f0866-b7d3-4e9c-97cc-b13d2502f843,Radio Dacia Paradis -Cluj Napoca,https://radiodacia02.live.nt.ro/,URLError
+directory,66cb7295-1596-43b4-8983-90a3afce42f2,"Jovem pan FM Curitiba 103,9",https://f108.fabricahost.com.br/jpcuritiba?f=1797009089N01M9K1D8VFKVMCVE8JEBMNJ67Y&tid=01M9K1D8VFCBW8D3HTBNTQZZ6M,HTTP 401
+directory,4ef73e6d-e17d-4b80-8e78-5e10b8ddb565,Makalu FM,https://www.hamropatro.com/api/radio/stream/318,HTTP 403
+directory,3e2e793d-0dc0-4cdd-b03d-adc252e0c662,Image FM,https://www.hamropatro.com/api/radio/stream/9,HTTP 403
+directory,ed85e634-3937-43d4-be20-288602c91713,All Jazz Radio ZA,https://zas3.ndx.co.za:8056/stream,URLError
+directory,43680e4a-c5b9-46ff-b79e-2dfa24118b76,ลูกทุ่งแม็กซาโก้https://thainetradio.com:8014,https://thainetradio.com:8014/,URLError
+directory,a413d8e0-3b71-4775-8e6d-525cc7635752,Smart Radio -Smart and Groovy,https://web.smartradio.ro:8443/smartgroovy,URLError
+directory,84901345-d259-470d-84c7-946ba64d36c8,Smart Radio -Smart and Rave,https://web.smartradio.ro:8443/smartrave,URLError
+directory,5bbfbea4-6e31-4291-8b2d-44c2016db0cb,Radio la Zona cr,https://c34.radioboss.fm:9056/stream,URLError
+directory,da5e3b42-6ab2-42cb-bf77-8040a62ca9ac,Radio Dacia Calm -Cluj Napoca,https://radiodacia04.live.nt.ro/,URLError
+directory,ab623c89-651e-49e6-8f78-714a2c260a90,VG Radio,https://vgradio.sytes.net/listen/vg_radio/radio,URLError
+directory,e87aae61-3441-4e1d-8d33-5ed984551103,Rádio Forró Tradicional,https://forrotradicional.com.br/hls/radioforrotradicional/baixo.m3u8,HTTP 403
+directory,58bf7768-a4c7-492c-a178-3412bb552c38,Red FM,https://www.hamropatro.com/api/radio/stream/5070153408577536,HTTP 403
+directory,da59f51b-a371-4350-b5cd-b603914e5bdc,Women's Radio,https://a3.asurahosting.com/listen/women-radio/radio.mp3,URLError
+directory,bfdf9373-487a-4806-8d31-e3db32d2c5c4,Radio Radio Network,https://stream.radioradio.es:4020/stream,URLError
+directory,f908d42f-1d0f-4492-88af-7b1a7ee88877,Mzati Radio,https://host2.streamafrica.net/listen/mzati_radio/radio.mp3,HTTP 502
+directory,9d1ae637-b524-4282-916a-a358adb30f4e,Radio O106,https://listen.radioking.com/radio/442799/stream/497147,HTTP 401
+directory,f1c1c113-b851-4497-aa8a-33e7bd51d579,Kalika FM Musical,https://www.hamropatro.com/api/radio/stream/5722620169289728,HTTP 403
+directory,0f35fc23-2196-4da8-ad2e-b95137db4805,Rajbanshi Online Radio,https://www.hamropatro.com/api/radio/stream/5089000765259776,HTTP 403
+directory,b141d7a8-81a2-4e96-8b3d-23e7938193fa,Radio X Metal,https://stream.radiox.sk:8443/metal.mp3,URLError
+directory,fd392002-a161-4360-a71a-9507a5ebe22e,Z Fm,https://node0.craftradio.ru:8000/193_CB039DF9,URLError
+directory,4b889ec9-03bd-4926-9daf-492883756e55,Global Export FM,https://radio.globalexport.ee/stream.mp3,TimeoutError
+directory,77bfb337-829b-403b-a495-d962987eb6ad,Exaltación FM,https://exaltacionfm.net:8070/stream,URLError
+directory,d5b88768-385c-443f-8f86-af45f96b8b37,Radio Sambridha Nepal (Nesdo Fm) (92.6),https://www.hamropatro.com/api/radio/stream/5712961207271424,HTTP 403
+directory,7c738df1-a57e-433f-bb48-7cae94edd73e,Nepali Sanchar Radio,https://www.hamropatro.com/api/radio/stream/160,HTTP 403
+directory,cf9a561f-e523-4b1d-a1c5-95f299b20011,Radio City,https://www.hamropatro.com/api/radio/stream/192,HTTP 403
+directory,aca58b51-603c-4fd5-9d14-bc914ae35510,Radio Kathmandu,https://www.hamropatro.com/api/radio/stream/592,HTTP 403
+directory,37951642-6a7a-446e-aabd-60178060b726,Music Maithili,https://www.hamropatro.com/api/radio/stream/1754975476345,HTTP 403
+directory,70e74968-bb73-4555-92fc-49004b0f525d,Radio X 256,https://stream.radiox.sk:8443/radiox_256.mp3,URLError
+directory,ff5f02cd-f4ba-4d00-9503-ecb9366c56e2,SLBC CIR,http://220.247.234.207:8000/cirstream,HTTP 404
+directory,ba798dfd-f293-4247-ab35-a3bed05c5ede,Radio Postaja Odzak,https://stream.rcast.net/70602,HTTP 403
+directory,ba7b2e71-a018-4df1-ba0a-31950d6631a5,Frecuencia Feeling 97.1 FM,https://server6.globalhostla.com:9332/stream,HTTP 404
+directory,0a20a1e3-c402-456b-a88b-0f95266cae1d,La Ke Buena 95.9 FM Puerto Vallarta,https://playradio.mx/proxy/kebuenav?mp=/stream,HTTP 401
+directory,efc9a2ad-c6e0-43ce-a881-17e60669abf5,Rádio Rede Aleluia 99.5 FM,https://azrmcsoftbroadcast.com.br/listen/rd99fm/rd99fm.aac,HTTP 502
+directory,b8a0cfa8-922d-483e-a3d0-540852bf1a46,Rock Classic Bits,http://stm25.xcast.com.br:6862/,URLError
+directory,b3c02c44-6118-4808-9973-5b06b1fec1e7,Smart Radio - București 107.3 FM,https://live.smartradio.ro:8443/live,URLError
+directory,5b221048-faec-455c-83d0-274cb47f3ce0,Radio Dacia Energie -Cluj Napoca,https://radiodacia01.live.nt.ro/,URLError
+directory,a174f47e-9c36-4c84-9f89-0fa063644a21,Radio Glasul Ortodoxiei,https://sonic.xservere.net:10884/stream,URLError
+directory,ac20914d-0ab9-4c8f-9438-0a8735a5327d,Speedy,http://server-27.stream-server.nl:8312/;listen.m3u,playlist with no working entry
+directory,c361e986-4575-46c4-8021-4867daf1868e,Bizim İller Radio,https://radyo.yayindakiler.com:4078/stream,HTTP 401
+directory,6c4ff524-1915-425d-a136-94afb6939503,Radio Audio Full Time Comedy,https://www.hamropatro.com/api/radio/stream/16,HTTP 403
+directory,def06385-f1ab-40a9-8cbb-ae61f9b53d08,Radio X Ľudovky (Uniza),https://stream.radiox.sk:8443/ludovky.mp3,URLError
+directory,a7375bac-e8f8-41cc-91c0-53ccc27a2978,Radio Skonto Chill,https://streams.radioskonto.lv:8443/chill,HTTP 404
+directory,010c6b6f-5d5a-4426-9dba-e1125c945d4f,Electro Lounge,https://wr16-ice.stream.khz.se/wr16_aac,URLError
+directory,4a1dce09-1414-40d6-a58e-6324b81273c1,Radio Amor 91.9 FM,https://ss.redradios.net:8021/stream,URLError
+directory,0f41dc05-66ea-46d2-be4c-55be4f86b4dc,SONS iradio,https://pl.crystalweb.net:6640/stream,URLError
+directory,5361807e-7732-42b9-8788-2bb33f57819a,Radio 105 Bombarder,https://radio105bombarder.com:21010/,URLError
+directory,6a7f7b5b-13e6-4750-944b-d112d0b582c3,Smart Radio -Smart Street,https://web.smartradio.ro:8443/smartstreet,URLError
+directory,9b59dbc1-799e-4a00-975c-db68454b1794,Radio Dacia Traditional -Cluj Napoca,https://radiodacia06.live.nt.ro/,URLError
+directory,8f0316c4-28c6-4240-b434-a10a60b6a951,Radio Tequila Manele (București),https://stream.rcast.net/200334,HTTP 403
+directory,2bacf060-eea9-4464-96f0-b229357944d2,Bizim İller Radyo,http://yayin.yayindakiler.com:4078/,HTTP 401
+directory,06a85841-1d1d-437c-8a31-81135d3d783f,87.7 FM Madama,https://free.rcast.net/70697,HTTP 403
+directory,45917824-e32c-4a59-a356-582501c5d8fe,Radio Comedy Champion,https://www.hamropatro.com/api/radio/stream/5694556735537152,HTTP 403
+directory,60227a9f-5496-4ea1-8719-438e7d99a743,Unique FM (97.6 MHz),https://www.hamropatro.com/api/radio/stream/360,HTTP 403
+directory,c68e0418-f3c2-4757-85d3-bfafa7726e83,UFRO Radio,https://mdstrm.com/audio/5e7d00bf57988307b310abff/live.m3u8,HTTP 404
+directory,e11cc315-37bf-4b05-a3ac-039f546fdb44,Той Думан,https://stream.gakku.kz:8443/live.mp3,URLError
+directory,85b8ca92-c8f2-4eda-a787-28002635ccc8,90.5 Hot FM Baguio,http://148.251.43.149:8675/stream,URLError
+directory,8c0f0d93-c3a1-43ca-a660-01e9e32977e7,LA MEGA 99.7 FM,http://acp4.lorini.net:30002/stream,HTTP 404
+directory,4e818ca1-8d00-47ae-a91f-403680272341,Radio Integracion,https://stream.nepsum.com/radiointegracion.mp3,HTTP 404
+directory,b69e9a65-f57a-4914-bea9-95c3afc3dc6c,"Nova Cerro Azul FM 87,9",https://servidor28-2.brlogic.com:8646/live?source=website,HTTP 404
+directory,63353098-69ce-44a6-aa21-c00ca1d1f0dd,Smart Radio -Smart Move,https://web.smartradio.ro:8443/smartmove,URLError
+directory,bcfed4fe-0493-412a-a835-134af924f60e,Vivi FM,https://free.rcast.net/200690,HTTP 403
+directory,a48631ce-dfcd-4635-b2a7-af632ee83cd0,Smart Radio -Smart AltRO,https://web.smartradio.ro:8443/smartaltro,URLError
+directory,09efda48-4f3a-4df6-88f7-a9022f12050b,Smart Radio -Smart Champs-Elysees,https://web.smartradio.ro:8443/smartchampselysees,URLError
+directory,cf3e7cdf-8b31-455f-8477-35d4b48ff9f8,Nativa Web Rádio Marabá ,https://america.jmservers.com.br:8040/radio,URLError
+directory,0d675f09-0753-4a0b-9095-5b7374c7032c,Rádio Agnus Dei FM,https://hts03.brascast.com:9144/live,HTTP 404
+directory,141a7a90-99b2-47ac-9b13-a01668fbdcb7,Capital FM Malawi,https://node.stream-africa.com:8443/CapitalFM,URLError
+directory,44d8387f-5f32-4ed8-a190-e805e7f4b183,"Радіо такт Вінниця 103,7",http://193.107.104.79:8007/taktonair.mp3,URLError
+directory,4965b921-4b80-45c0-9372-52b9c7b8b38d,Radio FanFM-RO,https://ssl.surfmusic.de/s.php?s=http%3A%2F%2Fradiofanfmro.zapto.org%3A8585%2Flive,URLError
+directory,f9aa87c1-a788-4c69-b9df-1c0beb36d293,Radio Dar,https://radiodar.md/stream.php,TimeoutError
+directory,8ec988d7-1eff-41d9-828a-fd53fc15eeb0,Bizimiller Radyo,http://yayin.yayindakiler.com:4078/;,HTTP 401
+directory,81d1c9d0-12a4-4cd0-8ea4-0703ea1fac90,Radio Big Boss,https://141.147.25.113:8000/radio.mp3,URLError
+directory,4b7d0907-1b0f-4da5-9848-9fe8c9539e02,FM Adhyatma Jyoti,https://www.hamropatro.com/api/radio/stream/502,HTTP 403
+directory,967553fd-2cf5-46f2-b068-891599c6f47c,NepalBodh,https://www.hamropatro.com/api/radio/stream/5762972326559744,HTTP 403
+directory,1c4df7d4-7b5f-4615-9355-d312c9db1ff8,Good News FM,https://www.hamropatro.com/api/radio/stream/5098435466231808,HTTP 403
+directory,ef4cff42-bf79-4781-9123-7333b574247f,Itahari FM,https://www.hamropatro.com/api/radio/stream/5704214992912384,HTTP 403
+directory,0925498e-15f7-425d-8183-0f62f4b94c15,Times FM (90.6 MHz),https://www.hamropatro.com/api/radio/stream/82,HTTP 403
+directory,e92d7180-deb5-48d1-aad1-0ae79d208672,SBS 고릴라디오M,https://radiolive.sbs.co.kr/sbsdmbpc/sbsdmb.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTY5ODk4NDEsInBhdGgiOiIvc2JzZG1iLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiNjhkNDhkNTYtMWUwZS00NTAwLWI5OWUtNTJiYzUxZDJjMzlmIiwiaWF0IjoxNzk2OTQ2NjQxfQ.x7yqJ7UOOEC8vA2MVgLa1ICXM_7zXiUiCevfnClvLdk,HTTP 403
+directory,9ccfb431-4bc1-4cf6-a148-fd7d8bc10a4b,Radio Logos MK,https://s2.stationplaylist.com:9280/macedonia.aac,HTTP 404
+directory,f4be1f55-685e-437e-84c4-b8734d6f5a2f,Smart Radio -Smart the Fusion,https://web.smartradio.ro:8443/smartfusion,URLError
+directory,a54dab13-d342-45be-936d-a0a9b6ade95b,Fm Sierras 107.9,http://giss.tv:8000/fmsierras.mp3,HTTP 404
+directory,87ebe6d8-65a5-427f-9792-12f673edae1c,Radio Dacia Relax -Cluj Napoca,https://radiodacia03.live.nt.ro/,URLError
+directory,3ccd3863-904a-4603-aa72-df1eb51f7422,SBS 러브FM,https://radiolive.sbs.co.kr/lovepc/lovefm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTcwMDA0MTksInBhdGgiOiIvbG92ZWZtLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiMDhmODJiYTItMTNkNy00MjAyLTk4YTctNzMzNzczZWM3N2I2IiwiaWF0IjoxNzk2OTU3MjE5fQ.ga6B2JP1ifokWO60fVZiUEwhEUYZESw1wxF8dAFhFRw,HTTP 403
+directory,09cdfd93-18f1-490c-925f-6446d1273ac2,PlayMusic FM,https://free.rcast.net/400,HTTP 403
+directory,40bcfdd2-6b27-4623-ae7f-f13138a8bcd9,Irénke Mulatós Rádiója,https://stream.diazol.hu:10092/stream,URLError
+directory,1b1f217d-9ae3-4960-bd08-e28cf4a97e66,Madinah FM,https://a7.siar.us/listen/madinafm/mp3,HTTP 502
+directory,d91a6a0b-2eec-4fe7-a2fb-c1f2e530297a,Radio Holeri FM,https://www.hamropatro.com/api/radio/stream/613,HTTP 403
+directory,24c8b1c2-cf0d-4621-b457-739357bca194,Antenna Foundation Nepal,https://www.hamropatro.com/api/radio/stream/362,HTTP 403
+directory,954ff8df-6000-443b-b139-b4a8ab4da720,Image News,https://www.hamropatro.com/api/radio/stream/439,HTTP 403
+directory,cded1cf7-d685-4332-8ce4-4ef9ea52bd85,Bhaktapur FM,https://www.hamropatro.com/api/radio/stream/303,HTTP 403
+directory,1e9e25f1-1703-430b-baca-3629d2d5bb98,Radio Entertainment,https://www.hamropatro.com/api/radio/stream/5659565563707392,HTTP 403
+directory,0179098d-0dac-4344-a5d4-c59d87757a6d,Kalika F.M,https://www.hamropatro.com/api/radio/stream/38,HTTP 403
+directory,9312ae29-0319-486a-854f-78e57493f2f9,Radio X64,https://stream.radiox.sk:8443/radiox_64.mp3,URLError
+directory,061cc14d-748c-47de-a482-8ddf89bc597f,SBS 파워FM,https://radiolive.sbs.co.kr/powerpc/powerfm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTcwMzI5MzYsInBhdGgiOiIvcG93ZXJmbS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6Ijg1MTM5MzcyLTNkZjMtNDBmZS1iMzYwLTU0ZjVjOTI3YzgzNSIsImlhdCI6MTc5Njk4OTczNn0.2_dt0UYHZaUUeScgI2MPGqafnyMa2RdbvHc1olX7vGU,HTTP 403
+directory,3ac2daef-c61c-4337-951a-1aab2cc021d4,Radio Farra 101.3 FM,http://rfs1.farra.com.py:8000/stream,HTTP 404
+directory,1c60a71b-13aa-4e2e-8ee6-5eb27da51993,Space FM,https://stream.spacefm.ee/live,URLError
+directory,79943ded-1a7c-4bee-b2b1-a302c6111eb9,La Q cadereita 93.5 FM,https://playradio.mx/proxy/qcaderyta?mp=/stream,HTTP 404
+directory,55956ca8-db3a-4bac-9664-955a30c0126a,Smart Radio -Smart on Trend,https://web.smartradio.ro:8443/smartontrend,URLError
+directory,a36ab8a7-73f4-4e65-901f-77a868206e1b,La Ranchada 103.9 FM,https://server.laradio.online/proxy/javier_diaz01?mp=/stream,HTTP 404
+directory,b0257aeb-70f7-4dab-baf2-4699ba9c9dda,Radio Dacia Clasic -Cluj Napoca,https://radiodacia05.live.nt.ro/,URLError
+directory,38ff6706-919c-4f68-a013-46b2d32846a6,Hype.FM,https://93.87.22.105:8000/hypefm,URLError
+directory,42e40f86-4b54-40ef-b89d-735160292e5b,Radio Suara Madiun,https://play-93fm.madiunkota.go.id/live,HTTP 404
+directory,a50b4c52-95a2-405b-b9e8-6d26cac93ea7,CIN,https://www.hamropatro.com/api/radio/stream/5630818481340416,HTTP 403
+directory,938804f1-04da-46ee-90ec-0a42b223b5f8,Radio Namaste (Ghorahi Dang),https://www.hamropatro.com/api/radio/stream/5676250880278528,HTTP 403
+directory,5addfb96-f8ad-4ae3-a9c8-0ed6a6704019,Radio Jhapa,https://www.hamropatro.com/api/radio/stream/612,HTTP 403
+directory,04e7fa15-da91-458b-810b-59e08c38a7d5,Triveni Times FM 100.6,https://www.hamropatro.com/api/radio/stream/5172139856494592,HTTP 403
+directory,bf789fb5-da18-420a-9bcb-0a7aa73885c1,Siddhartha  FM,https://www.hamropatro.com/api/radio/stream/5664612039000064,HTTP 403
+directory,9656fff3-b36b-49b4-8666-a9c62de8bcf0,Radio Parasi,https://www.hamropatro.com/api/radio/stream/223,HTTP 403
+directory,dbecd435-e1d1-4a43-bb81-de7ca8d669bd,Sky FM,https://www.hamropatro.com/api/radio/stream/118,HTTP 403
+directory,878f1412-268b-4b4f-8b09-33c265caff76,Advance FM,https://www.hamropatro.com/api/radio/stream/1777266954225,HTTP 403
+directory,65ca3ebb-e704-4eeb-b530-2ac4706d08e6,Radio Saugat,https://www.hamropatro.com/api/radio/stream/401,HTTP 403
+directory,254a84c9-7560-46f6-abf7-8f4592a1bb2d,Baideshik Rojgar,https://www.hamropatro.com/api/radio/stream/5645757971431424,HTTP 403
+directory,4053d4ae-0c32-4d22-baeb-15e65aa8ea3e,Jayaprithvi FM,https://www.hamropatro.com/api/radio/stream/5668801058177024,HTTP 403
+directory,5f363813-6a9b-45ed-bb2d-41ae7c80b144,Rautahat FM,https://www.hamropatro.com/api/radio/stream/5753165192364032,HTTP 403
+directory,bb2806c3-49c2-499a-9ff2-4b7762ff26ae,SBS 파워FM,https://radiolive.sbs.co.kr/powerpc/powerfm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTY5ODk3MTQsInBhdGgiOiIvcG93ZXJmbS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjEyMTExNTE0LWU5N2QtNDI0OC1iOTAwLWQxM2UwYWQwNzMzYSIsImlhdCI6MTc5Njk0NjUxNH0.1Tz3YL9M_mNCoFpal3ReX7krZiRsrZZEJ3HCO7Rz2M8,HTTP 403
+directory,0eb917c2-6544-4069-ba27-0c46bd9d066d,Ritmo Hits 91.5 FM,https://ritmohits.net:8010/stream,URLError
+directory,1101aa57-b5b0-434b-8c66-fa979f9239be,Útvarp Boðun,https://bodun.is:8443/stream?type=.mp3,URLError
+directory,b4d6c4ae-0b79-4d95-8067-c3eee480abb8,Eli.T. Stereo 104.3 Fm,https://fpsnew1.listen2myradio.com:2199/listen.php?ip=82.145.63.6&port=4772&type=s1,too little audio
+directory,ebd24ba3-1f7b-4e81-8608-36ceb8275927,Smart Radio -Smart in Lounge,https://web.smartradio.ro:8443/smartlounge,URLError
+directory,5a10daed-1c66-45d7-afd8-011d1b3cc9aa,Smart Radio -Smart Oxford Street,https://web.smartradio.ro:8443/smartoxfordstreet,URLError
+directory,69681626-efe8-4990-abc6-61dc431eb44a,Radio Extrem -Brăila,https://radiolive.radio-extrem.com:8004/stream,URLError
+directory,67dd0518-e0ed-45af-8fb9-34ff0a1688c4,Radio Estelar 92.5 La Paz Bolivia,https://emiteradio.com/proxy/estelar?mp=/stream,HTTP 502
+directory,da32fe6d-2c0d-4ffa-bf9d-b408e077417c,OMÜ Radyo,https://omuradyo.ozelip.com/8042/stream,HTTP 401
+directory,43fdaead-4580-44e3-a071-c4f008969897,Radio Sajha Online,https://www.hamropatro.com/api/radio/stream/5153047720230912,HTTP 403
+directory,9dbdf7b4-55f1-45b0-bf7f-e81fafadad32,Radio Shivashakti,https://www.hamropatro.com/api/radio/stream/556,HTTP 403
+directory,680b7512-e8f8-4ab9-9922-57479b828d58,Music City,https://www.hamropatro.com/api/radio/stream/5685532208136192,HTTP 403
+directory,26588dea-e441-4df9-96fc-9a82c30b6583,Synergy FM,https://www.hamropatro.com/api/radio/stream/5761100687605760,HTTP 403
+directory,3310bf2a-76c4-4d1d-aa01-debaf6645b99,BODHI FM,https://www.hamropatro.com/api/radio/stream/5782147784900608,HTTP 403
+directory,076ba979-9cd6-43d4-813f-a6647eccc104,Newa FM,https://www.hamropatro.com/api/radio/stream/624,HTTP 403
+directory,1d9efcb5-a2bb-42cb-8b4d-10b7bbb4b4d8,Radio Gaatha,https://www.hamropatro.com/api/radio/stream/1754975331580,HTTP 403
+directory,f840a94b-25b8-49d4-a8ce-632d59e72980,Radio Rudraksha,https://www.hamropatro.com/api/radio/stream/25,HTTP 403
+directory,0f4abf1c-6907-4860-9fe9-383ca7890867,Radio Sagarmatha,https://www.hamropatro.com/api/radio/stream/36,HTTP 403
+directory,f56f958e-a34a-496a-b2ef-30d85b798e53,Music Joy Radio,https://www.hamropatro.com/api/radio/stream/373,HTTP 403
+directory,7c6b8eb1-f26f-4bd1-9257-7e95e605a8e7,Radio Namaste (92.8 MHz),https://www.hamropatro.com/api/radio/stream/45,HTTP 403
+directory,f369e6d7-2c80-468f-a2e2-6eda9886feb1,Relation FM,https://www.hamropatro.com/api/radio/stream/492,HTTP 403
+directory,379f5eb4-8eaa-4c52-8118-5412ee817238,Radio Janmabhumi,https://www.hamropatro.com/api/radio/stream/5072336292151296,HTTP 403
+directory,b76fedcc-e49a-48b9-a091-ca54ffae81bf,Radio Jugar FM,https://www.hamropatro.com/api/radio/stream/5098565154111488,HTTP 403
+directory,f0f976ed-9e7a-4cb5-b998-02588569f130,Radio Kalaiya,https://www.hamropatro.com/api/radio/stream/638,HTTP 403
+directory,7e5aa8f2-eb81-4ac9-bc8a-b399a11d44bd,AUTOPOSTAS RADIO,https://185.80.131.47/listen/autopostas/radio.mp3,URLError
+directory,207b21a1-b67e-4b52-9582-0db71b29fcdc,Pulse FM,https://onair.pulsefm.cloud/listen/pulsefm/pulsefm,URLError
+directory,217d91ba-801e-40fc-b0fc-160c517e0dfd,Psy Radio - Alternative,http://streamer.psyradio.org:8040/listen.mp3,TimeoutError
+directory,7cceedf8-11de-4827-8da4-ec15c9e1d048,Sonic,https://wr10-ice.stream.khz.se/wr10_aac,HTTP 401
+directory,cd080c4d-3b87-4a0a-b3f3-724ed7dabcf4,96 KOOL FM,https://66.23.226.85/proxy/cfahd1/stream,URLError
+directory,0d7b54c2-5da8-404e-88af-5d3829787ca4,Radio Nanduti,http://sc.host-live.com:8100/stream,URLError
+directory,e9e034e8-279b-4b5b-a085-44af25e0e4d3,Enlaon Radio Online,http://radio.host.com.py:9968/stream,URLError
+directory,08bb8912-5aa3-49a0-abfb-aa5440f701cf,Coalville Public Radio,https://uksoutha.streaming.broadcast.radio/cpr,HTTP 401
+directory,5ba8c249-22a1-4386-87e9-5cc6ef1ad3dc,RadioTop20 Terrassa,https://app.sonicpanelradio.com/8448/stream,not audio (text/html)
+directory,34f1cb15-6da0-46d0-89ce-2a914d95f50f,Super 1150 SP,https://streaming.fox.srv.br:8072/stream,URLError
+directory,f9b196f4-a3da-48ab-95da-a2857a1b7ea6,Radio Alinafe,https://radioalinafe.live/stream,HTTP 404
+directory,3db5c582-d185-4aa8-a97a-cb0d83485052,Bizimiller Radio,http://yayin.yayindakiler.com:4078/stream,HTTP 401
+directory,5659c914-355f-47c1-a6b4-c93d854bacf1,Radio Glas Podravine,https://sonic.brziserver.com/8002/stream,URLError
+directory,36879e33-4ee9-42b8-b648-6f53b3c52662,NST Music FM,https://free.rcast.net/70948,HTTP 403
+directory,99f42298-0969-4375-9e53-8e03b06f298e,Radio IDOLA 96.6 FM BSK RADIO NETWORK,https://stream1.bskmedia.net/listen/jaringan_lampung/idolafm,HTTP 404
+directory,ad80df58-5edc-49b9-bffd-7a813cf02766,Elshifa Radio Subang,https://icecast.elshifaradio.com/stream.mp3,HTTP 404
+directory,1832122b-5cc8-4312-9b31-71a70157f5cc,JOKOSHOT FM,https://declared-pac-broken-roulette.trycloudflare.com/live.mp3,URLError
+directory,83d3c1ea-8edd-4ff3-9975-84a027908d46,JOKOSHOT FM,https://clarity-url-posted-participation.trycloudflare.com/live.mp3,URLError
+directory,bb7e1693-ffe2-419f-93a5-b6308c17b9e8,JOKOSHOT FM,https://left-throat-aquatic-fired.trycloudflare.com/live.mp3,URLError
+directory,4a9251d7-1ead-420a-867c-949992ac4d47,JOKOSHOT FM,https://discover-humidity-indexed-memo.trycloudflare.com/live.mp3,URLError
+directory,d613dddb-407d-4f8e-8b52-595144c173e9,Radio Bijayabasti,https://www.hamropatro.com/api/radio/stream/536,HTTP 403
+directory,2af78431-a387-401a-813f-1ad1ede8265b,Nsanchar Online Radio,https://www.hamropatro.com/api/radio/stream/5729629102931968,HTTP 403
+directory,5b6b2fb8-015f-44da-9648-8f47e4aa74e9,Online Radio Darpan,https://www.hamropatro.com/api/radio/stream/5752453079236608,HTTP 403
+directory,5fe3ba88-db3f-41ce-8371-b9d3e781641f,Hetauda Online Radio,https://www.hamropatro.com/api/radio/stream/1755667163178,HTTP 403
+directory,eb8ad7f7-8e26-461a-9e92-626c6ef3f18a,Radio Chitwan Aawaj,https://www.hamropatro.com/api/radio/stream/1765183103366,HTTP 403
+directory,3f31ba8e-6d42-46c3-8caa-9642937b4d27,Afno Fm Okhaldhunga,https://www.hamropatro.com/api/radio/stream/5135177703489536,HTTP 403
+directory,9f9cd9e9-5d34-4ce6-98f4-21607d8bda92,Radio Samarpan,https://www.hamropatro.com/api/radio/stream/545,HTTP 403
+directory,25d02136-f618-4dbf-96bd-7f8cdb2c1ecf,Radio Ganatantra Aawaj,https://www.hamropatro.com/api/radio/stream/5661090081931264,HTTP 403
+directory,a24a117f-15c1-46e2-8b9f-df383e9e0273,Khulaasa News,https://www.hamropatro.com/api/radio/stream/5663048301805568,HTTP 403
+directory,90ec4b05-a21e-4069-b871-b83b3155a5ba,Radio Sarangi (Pokhara) (101.3 Mhz),https://www.hamropatro.com/api/radio/stream/5666633592864768,HTTP 403
+directory,d9a5e051-2d96-43b6-a679-f2efbe59e2ae,Radio Nagarik Chaso,https://www.hamropatro.com/api/radio/stream/5724460680216576,HTTP 403
+directory,9e5b36c6-3d8e-474a-9398-0d9de531b052,Radio Sarangi (Morang),https://www.hamropatro.com/api/radio/stream/5730595890003968,HTTP 403
+directory,1be28981-9c31-4bae-b167-19137409f41b,24 Asal Sathi Radio,https://www.hamropatro.com/api/radio/stream/5731129271255040,HTTP 403
+directory,0e93d879-0e0d-4cc1-a935-e005753e0d38,Prime Fm,https://www.hamropatro.com/api/radio/stream/5744707193798656,HTTP 403
+directory,e68c76c3-4b09-4ba3-a60d-67d6649ac02a,Radio Bandipur FM,https://www.hamropatro.com/api/radio/stream/60,HTTP 403
+directory,a7f853ab-32ce-4187-b2c8-f0bfebafcc31,Radio Simana,https://www.hamropatro.com/api/radio/stream/649,HTTP 403
+directory,fc91c072-831a-400c-a078-2f39117c9100,La Marina FM,https://streaming2.elitecomunicacion.es:8248/stream,URLError
+directory,dca99d52-4163-4986-b10b-881ecbac4639,toker,https://live.toker.fm:6060/,URLError
+directory,a0539fc4-0500-45ab-827e-f9a0737eef2a,Rock & Pop,http://sc.host-live.com:8106/stream,URLError
+directory,ddd5c342-8de3-4b35-8009-bcb45489d848,Radio Disney Paraguay,http://rds1.radiomagic.com.py:8000/stream,HTTP 404
+directory,df45d115-f1ee-4467-b6c8-b8b9115e909b,Alanya FM,https://radyo.yayin.com.tr:5156/stream?,URLError
+directory,6b0c3e6a-e690-4eb5-9558-7246a59a37cf,Radio Siete 107.7 FM,http://rss1.siete.com.py:8000/stream,HTTP 404
+directory,9477ae65-5241-4a4c-80d2-7e3dcbf8a553,JOKOSHOT FM,https://authority-rain-prison-curves.trycloudflare.com/live.mp3,URLError
+directory,b36f7c22-2678-4338-8100-dfc7afe5c8e5,Daman FM,https://www.hamropatro.com/api/radio/stream/5118707611205632,HTTP 403
+directory,fbea0f21-25c9-47b7-8775-8b4eecf47913,Jagaran Radio Online,https://www.hamropatro.com/api/radio/stream/5122105970524160,HTTP 403
+directory,b40fbc1c-80b3-415d-859d-bbba83f7d49a,Krishi Radio,https://www.hamropatro.com/api/radio/stream/5159000981110784,HTTP 403
+directory,52407aef-8369-49f2-bc6f-efb6fe814e11,Radio Himshikhar,https://www.hamropatro.com/api/radio/stream/5169237691727872,HTTP 403
+directory,7b2c9c14-07e1-4b61-9f16-2d65dfa35eb1,Janata Radio,https://www.hamropatro.com/api/radio/stream/5204489751494656,HTTP 403
+directory,7c3a3a76-3bcf-41d6-9c30-a6a48125bc93,Radio Artha Sarokar,https://www.hamropatro.com/api/radio/stream/5641049345097728,HTTP 403
+directory,fcde3a55-d4c9-44f6-9588-4f81774dcc40,Radio Bandhan,https://www.hamropatro.com/api/radio/stream/5676510457364480,HTTP 403
+directory,a501ab28-07bd-4bf6-a3eb-a6b5ab597d3d,Radio Sauraha,https://www.hamropatro.com/api/radio/stream/5697008457220096,HTTP 403
+directory,4c11c497-f31f-4462-ab3f-c3133d54a499,Radio Pariwartan,https://www.hamropatro.com/api/radio/stream/5702767270166528,HTTP 403
+directory,014d0669-85ca-4278-87c2-2d5efce9e6b1,Hajurko Radio,https://www.hamropatro.com/api/radio/stream/5718242976858112,HTTP 403
+directory,7cb08668-3c39-4343-b840-14892ae28d0d,Radio Chitwan,https://www.hamropatro.com/api/radio/stream/5756424605007872,HTTP 403
+directory,a3f71a6c-1451-4390-aee3-54d708f85aa7,Radio Deshantar,https://www.hamropatro.com/api/radio/stream/603,HTTP 403
+directory,80507d00-a63d-4963-abaf-e127c0fcefa8,Radio Harpal,https://www.hamropatro.com/api/radio/stream/604,HTTP 403
+directory,71ff4a02-98f2-4f86-8e02-e05938d246f0,HOPE FM,https://zas7.ndx.co.za:8020/stream,URLError
+directory,20df90df-af39-4e66-9c32-72fe9df06249,SKONTONS,https://streams.radioskonto.lv:8443/skonto-juniors,HTTP 404
+directory,d9a6099b-a239-4872-aa74-9b8e23a48345,Topp 40,https://fm23-ice.stream.khz.se/fm23_aac,HTTP 401
+directory,834a514f-ed9d-4044-b52f-5dd62c939cc6,Rock FM,https://fm22-ice.stream.khz.se/fm22_aac,HTTP 401
+directory,97c7a217-27da-4ff8-9194-47e8c447564b,Radio Shkelzeni,https://listen.radioking.com/radio/193411/stream/235768,HTTP 401
+directory,63e1f703-a1ce-402c-adfd-69b380df8c18,RadioHits,https://stream.rcast.net/71184,HTTP 403
+directory,ca99e935-84e5-4c9f-9d98-f6b85987104d,Radio Pangea,https://eu4.fastcast4u.com/proxy/r123312/stream,HTTP 503
+directory,dc435ef2-5d74-4648-8f08-1b20f0244d8e,Prof K. Online Radio,https://play.streamafrica.net/profkradio,HTTP 502
+directory,a3a37438-cb0f-4743-82e6-7f771d31f1fc,"GOMES FM 100,7",https://server19.srvsh.com.br:8126/,URLError
+built-in,import-the-kyoto-connection,The Kyoto Connection,https://server.laradio.online:59009/live,URLError
+built-in,import-psyndora-chillout,Psyndora - Chillout,https://cast.magicstreams.gr:9125/;,URLError
+built-in,import-ksol-from-the-valleys-of-kasol,KSOL - From the Valleys of Kasol,https://ksol.live/hls/from_the_valleys_of_kasol/aac_hifi.m3u8,TimeoutError
+built-in,import-ksol-suno-toh-sahi,KSOL - Suno Toh Sahi,https://ksol.live/hls/suno_toh_sahi/aac_hifi.m3u8,TimeoutError
+built-in,import-synthetic-fm,Synthetic FM,https://mediaserv38.live-streams.nl:18040/live,URLError
+built-in,import-synthetic-fm-new-italo-generation,Synthetic FM - New Italo Generation,https://mediaserv38.live-streams.nl:18030/stream,URLError
+built-in,import-ace-cafe-radio,Ace Cafe Radio,https://listen.radioking.com/radio/69079/stream/106852,HTTP 401
+built-in,import-dead-air,Dead Air,https://screamcheese.radioca.st/stream,HTTP 502
+built-in,import-bbc-radio-1-england,BBC Radio 1 (England),http://as-hls-uk-live.akamaized.net/pool_904/live/uk/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio%3d128000.norewind.m3u8,HTTP 410
+built-in,import-bbc-radio-1xtra,BBC Radio 1Xtra,http://as-hls-uk-live.akamaized.net/pool_904/live/uk/bbc_1xtra/bbc_1xtra.isml/bbc_1xtra-audio%3d128000.norewind.m3u8,HTTP 410
+built-in,import-bbc-radio-2,BBC Radio 2,http://as-hls-uk-live.akamaized.net/pool_904/live/uk/bbc_radio_two/bbc_radio_two.isml/bbc_radio_two-audio%3d128000.norewind.m3u8,HTTP 410
+built-in,import-forth-1,Forth 1,http://edge-bauerall-01-gos2.sharp-stream.com/forth1.mp3,URLError
+built-in,import-lake-district-radio,Lake District Radio,https://streamer.radio.co:80/sf97bc756a/listen,HTTP 403
+built-in,import-rock-fm,Rock FM,http://edge-bauerall-01-gos2.sharp-stream.com/rock.mp3,URLError
+built-in,import-virgin-radio,Virgin Radio,http://radio.virginradio.co.uk/stream?ref=rf,HTTP 404
+built-in,import-virgin-radio-80s-plus,Virgin Radio 80s PLUS,http://radio.virginradio.co.uk/stream-pride?ref=rf,HTTP 404
+built-in,import-virgin-radio-anthems,Virgin Radio Anthems,http://radio.virginradio.co.uk/stream-anthems?ref=rf,HTTP 404
+built-in,import-virgin-radio-chilled,Virgin Radio Chilled,http://radio.virginradio.co.uk/stream-chilled?ref=rf,HTTP 404
+built-in,import-absolute-classic-rock,Absolute Classic Rock,http://edge-bauerall-01-gos2.sharp-stream.com/absoluteclassicrock.aac,URLError
+built-in,import-absolute-radio,Absolute Radio,http://edge-bauerall-01-gos2.sharp-stream.com/absoluteradio.aac,URLError
+built-in,import-absolute-radio-00s,Absolute Radio 00s,http://edge-bauerall-01-gos2.sharp-stream.com/absolute00s.aac,URLError
+built-in,import-absolute-radio-60s,Absolute Radio 60s,http://edge-bauerall-01-gos2.sharp-stream.com/absolute60s.aac,URLError
+built-in,import-absolute-radio-70s,Absolute Radio 70s,http://edge-bauerall-01-gos2.sharp-stream.com/absolute70s.aac,URLError
+built-in,import-absolute-radio-80s,Absolute Radio 80s,http://edge-bauerall-01-gos2.sharp-stream.com/absolute80s.aac,URLError
+built-in,import-absolute-radio-90s,Absolute Radio 90s,http://edge-bauerall-01-gos2.sharp-stream.com/absolute90s.aac,URLError
+built-in,import-absolute-radio-country,Absolute Radio Country,http://edge-bauerall-01-gos2.sharp-stream.com/countryhits.aac,URLError
+built-in,import-scala-radio,Scala Radio,http://edge-bauerall-01-gos2.sharp-stream.com/scala.aac,URLError
+built-in,import-magic-london,Magic (London),http://edge-bauerall-01-gos2.sharp-stream.com/magic1054.aac,URLError
+built-in,import-magic-chilled,Magic Chilled,http://edge-bauerall-01-gos2.sharp-stream.com/magicchilled.aac,URLError
+built-in,import-magic-soul,Magic Soul,http://edge-bauerall-01-gos2.sharp-stream.com/magicsoul.aac,URLError
+built-in,import-mellow-magic,Mellow Magic,http://edge-bauerall-01-gos2.sharp-stream.com/magicmellow.aac,URLError
+built-in,import-heat-radio,heat Radio,http://edge-bauerall-01-gos2.sharp-stream.com/heat.aac,URLError
+built-in,import-jazz-fm,Jazz FM,http://edge-bauerall-01-gos2.sharp-stream.com/jazz.aac,URLError
+built-in,import-kerrang-radio,Kerrang! Radio,http://edge-bauerall-01-gos2.sharp-stream.com/kerrang.aac,URLError
+built-in,import-kiss-uk,KISS (UK),http://edge-bauerall-01-gos2.sharp-stream.com/kissnational.aac,URLError
+built-in,import-kiss-fresh,KISS FRESH,http://edge-bauerall-01-gos2.sharp-stream.com/kissfresh.aac,URLError
+built-in,import-kisstory,KISSTORY,http://edge-bauerall-01-gos2.sharp-stream.com/kisstory.aac,URLError
+built-in,import-planet-rock,Planet Rock,http://edge-bauerall-01-gos2.sharp-stream.com/planetrock.aac,URLError
+built-in,import-greatest-hits-radio-north-west-cumbria,Greatest Hits Radio (North West) (Cumbria),http://edge-bauerall-01-gos2.sharp-stream.com/cfm.aac,URLError
+built-in,import-hits-radio-manchester,Hits Radio (Manchester),http://edge-bauerall-01-gos2.sharp-stream.com/key.aac,URLError
+built-in,import-hits-radio-uk,Hits Radio (UK),http://edge-bauerall-01-gos2.sharp-stream.com/hits.aac,URLError
+built-in,import-hits-radio-pride,Hits Radio Pride,http://edge-bauerall-01-gos2.sharp-stream.com/hitsradiopride.aac,URLError
+built-in,import-clyde-1,Clyde 1,http://edge-bauerall-01-gos2.sharp-stream.com/clyde1.aac,URLError
+built-in,import-cool-fm,Cool FM,http://edge-bauerall-01-gos2.sharp-stream.com/coolfm.aac,URLError
+built-in,import-downtown-country,Downtown Country,http://edge-bauerall-01-gos2.sharp-stream.com/downtowncountry.aac,URLError
+built-in,import-downtown-radio,Downtown Radio,http://edge-bauerall-01-gos2.sharp-stream.com/downtown.aac,URLError
+built-in,import-free-radio-birmingham,Free Radio (Birmingham),http://edge-bauerall-01-gos2.sharp-stream.com/freebirmingham.aac,URLError
+built-in,import-gem,Gem,http://edge-bauerall-01-gos2.sharp-stream.com/gem106.aac,URLError
+built-in,import-hallam-fm,Hallam FM,http://edge-bauerall-01-gos2.sharp-stream.com/hallam.aac,URLError
+built-in,import-lincs-fm,Lincs FM,http://edge-bauerall-01-gos2.sharp-stream.com/net1lincoln.aac,URLError
+built-in,import-metro-radio,Metro Radio,http://edge-bauerall-01-gos2.sharp-stream.com/metro.aac,URLError
+built-in,import-mfr,MFR,http://edge-bauerall-01-gos2.sharp-stream.com/mfrfm.aac,URLError
+built-in,import-northsound-1,Northsound 1,http://edge-bauerall-01-gos2.sharp-stream.com/northsound1.aac,URLError
+built-in,import-pirate-fm-west,Pirate FM (West),http://edge-bauerall-01-gos2.sharp-stream.com/net1cornwall.aac,URLError
+built-in,import-pulse-1,Pulse 1,http://edge-bauerall-01-gos2.sharp-stream.com/net1bradford.aac,URLError
+built-in,import-radio-borders,Radio Borders,http://edge-bauerall-01-gos2.sharp-stream.com/borders.aac,URLError
+built-in,import-radio-city,Radio City,http://edge-bauerall-01-gos2.sharp-stream.com/city.aac,URLError
+built-in,import-signal-1,Signal 1,http://edge-bauerall-01-gos2.sharp-stream.com/net1stoke.aac,URLError
+built-in,import-tay-2,Tay 2,http://edge-bauerall-01-gos2.sharp-stream.com/tayam.aac,URLError
+built-in,import-tay-fm,Tay FM,http://edge-bauerall-01-gos2.sharp-stream.com/tayfm.aac,URLError
+built-in,import-tfm,TFM,http://edge-bauerall-01-gos2.sharp-stream.com/tfm.aac,URLError
+built-in,import-the-wave,The Wave,http://edge-bauerall-01-gos2.sharp-stream.com/net1swansea.aac,URLError
+built-in,import-viking-fm,Viking FM,http://edge-bauerall-01-gos2.sharp-stream.com/viking.aac,URLError
+built-in,import-wave-105,Wave 105,http://edge-bauerall-01-gos2.sharp-stream.com/wave105.aac,URLError
+built-in,import-west-fm,West FM,http://edge-bauerall-01-gos2.sharp-stream.com/westfm.aac,URLError
+built-in,import-west-sound-ayrshire,West Sound (Ayrshire),http://edge-bauerall-01-gos2.sharp-stream.com/westsound.aac,URLError
+built-in,import-sunshine-fm-104-9,Sunshine FM 104.9,https://21363.live.streamtheworld.com/4SFM_SC,URLError
+built-in,playlist-absolute-10s,Absolute 10s,https://icy-e-bab-04-cr.sharp-stream.com/absolute10s.mp3,HTTP 500
+built-in,playlist-absolute-20s,Absolute 20s,https://icy-e-bab-04-cr.sharp-stream.com/absolute20s.mp3,HTTP 502
+built-in,playlist-magic-radio,Magic Radio,https://icy-e-bab-04-cr.sharp-stream.com/magic.mp3,HTTP 404
+built-in,playlist-magic-at-the-musicals,Magic at the Musicals,https://icy-e-bab-04-cr.sharp-stream.com/magicmusicals.mp3,HTTP 404
+built-in,playlist-greatest-hits-radio,Greatest Hits Radio,https://icy-e-bab-04-cr.sharp-stream.com/greatesthitsradio.mp3,HTTP 404
+built-in,playlist-smooth-70s,Smooth 70s,https://media-ssl.musicradio.com/Smooth70sMP3.mp3,HTTP 404
+built-in,playlist-smooth-80s,Smooth 80s,https://media-ssl.musicradio.com/Smooth80sMP3.mp3,HTTP 404
+built-in,playlist-radio-x-classic-rock,Radio X Classic Rock,https://media-ssl.musicradio.com/RadioXClassicRockMP3.mp3,HTTP 404
+built-in,playlist-lbc,LBC,https://media-ssl.musicradio.com/LBCMP3.mp3,HTTP 404
+built-in,playlist-lbc-news,LBC News,https://media-ssl.musicradio.com/LBCNewsMP3.mp3,HTTP 404
+built-in,playlist-talksport,talkSPORT,https://radio.talksport.com/stream/talksport.mp3,HTTP 404
+built-in,playlist-talkradio,talkRADIO,https://radio.talkradio.co.uk/stream/talkradio.mp3,HTTP 404
+built-in,playlist-1-fm-bay-smooth-jazz,1.FM Bay Smooth Jazz,http://185.33.21.112/smoothjazz_128.mp3,URLError
+built-in,playlist-1-fm-absolute-country-hits,1.FM Absolute Country Hits,http://185.33.21.112/country_128.mp3,URLError
+built-in,playlist-1-fm-classic-rock,1.FM Classic Rock,http://185.33.21.112/classicrock_128.mp3,URLError
+built-in,playlist-181-fm-oldies-101,181.FM Oldies 101,http://listen.181fm.com/181-oldies_128k.mp3,HTTP 404
+built-in,playlist-181-fm-lite-101,181.FM Lite 101,http://listen.181fm.com/181-lite_128k.mp3,HTTP 404
+built-in,playlist-somafm-deep-space-one,SomaFM Deep Space One,https://ice1.somafm.com/deepspaceone-128-mp3.mp3,HTTP 404
+built-in,playlist-somafm-boot-liquor,SomaFM Boot Liquor,https://ice1.somafm.com/bootliquor-128-mp3.mp3,HTTP 404
+built-in,playlist-somafm-metal-detector,SomaFM Metal Detector,https://ice1.somafm.com/metal-128-mp3.mp3,HTTP 404
+built-in,playlist-somafm-thistleradio,SomaFM ThistleRadio,https://ice1.somafm.com/thistle-128-mp3.mp3,HTTP 404
+built-in,playlist-somafm-illinois-street-lounge,SomaFM Illinois Street Lounge,https://ice1.somafm.com/illstreet-128-mp3.mp3,HTTP 404
+built-in,playlist-radio-paradise-world-etc-mix,Radio Paradise World / Etc Mix,https://stream.radioparadise.com/world-etc-128.mp3,HTTP 404
+built-in,playlist-bbc-radio-1,BBC Radio 1,https://stream.live.vc.bbcmedia.co.uk/bbc_radio_one.m3u8,not audio (text/html)
+built-in,playlist-bbc-radio-3,BBC Radio 3,https://stream.live.vc.bbcmedia.co.uk/bbc_radio_three.m3u8,not audio (text/html)
+built-in,playlist-bbc-radio-4,BBC Radio 4,https://stream.live.vc.bbcmedia.co.uk/bbc_radio_fourfm.m3u8,not audio (text/html)
+built-in,playlist-bbc-radio-4-extra,BBC Radio 4 Extra,https://stream.live.vc.bbcmedia.co.uk/bbc_radio_four_extra.m3u8,not audio (text/html)
+built-in,playlist-bbc-radio-5-live,BBC Radio 5 Live,https://stream.live.vc.bbcmedia.co.uk/bbc_radio_five_live.m3u8,not audio (text/html)
+built-in,playlist-bbc-radio-5-sports-extra,BBC Radio 5 Sports Extra,https://stream.live.vc.bbcmedia.co.uk/bbc_radio_five_live_sports_extra.m3u8,not audio (text/html)
+built-in,playlist-bbc-radio-asian-network,BBC Radio Asian Network,https://stream.live.vc.bbcmedia.co.uk/bbc_asian_network.m3u8,not audio (text/html)
+built-in,playlist-bbc-world-service,BBC World Service,https://stream.live.vc.bbcmedia.co.uk/bbc_world_service.m3u8,not audio (text/html)
+built-in,playlist-bbc-world-service-english,BBC World Service English,https://stream.live.vc.bbcmedia.co.uk/bbc_world_service_english.m3u8,not audio (text/html)
+built-in,playlist-npr-news,NPR News,https://npr-ice.streamguys1.com/live.m3u8,HTTP 404
+built-in,playlist-wnyc-93-9-fm,WNYC 93.9 FM,https://fm939.wnyc.org/wnycfm.m3u8,HTTP 404
+built-in,playlist-wnyc-am-820,WNYC AM 820,https://am820.wnyc.org/wnycam.m3u8,HTTP 404
+built-in,playlist-wbez-91-5,WBEZ 91.5,https://stream.wbez.org/live.m3u8,HTTP 404
+built-in,playlist-kutx-98-9,KUTX 98.9,https://kutx.streamguys1.com/kutx-web.m3u8,URLError
+built-in,playlist-kut-90-5,KUT 90.5,https://kut.streamguys1.com/kut-web.m3u8,URLError
+built-in,playlist-kpcc-89-3,KPCC 89.3,https://live.scpr.org/kpcclive.m3u8,HTTP 404
+built-in,playlist-kcrw-89-9,KCRW 89.9,https://kcrw.streamguys1.com/kcrw_192k_mp3_e24_internet_radio.m3u8,URLError
+built-in,playlist-kqed-88-5,KQED 88.5,https://streams.kqed.org/kqedfm.m3u8,HTTP 404
+built-in,playlist-wamu-88-5,WAMU 88.5,https://wamu.streamguys1.com/wamu-web.m3u8,URLError
+built-in,playlist-wbur-90-9,WBUR 90.9,https://wbur.streamguys1.com/wbur-web.m3u8,URLError
+built-in,playlist-minnesota-public-radio-news,Minnesota Public Radio News,https://mpr-news.streamguys1.com/mprnews.m3u8,URLError
+built-in,playlist-minnesota-public-radio-classical,Minnesota Public Radio Classical,https://mpr-classical.streamguys1.com/mprclassical.m3u8,URLError
+built-in,playlist-minnesota-public-radio-current,Minnesota Public Radio Current,https://mpr-current.streamguys1.com/mprcurrent.m3u8,URLError
+built-in,import-supplied-bbc-radio-4-dab,BBC Radio 4 (DAB),http://as-hls-uk-live.akamaized.net/pool_904/live/uk/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio%3d128000.norewind.m3u8,HTTP 410
+built-in,import-supplied-bbc-radio-4-lw,BBC Radio 4 (LW),http://as-hls-uk-live.akamaized.net/pool_904/live/uk/bbc_radio_fourlw/bbc_radio_fourlw.isml/bbc_radio_fourlw-audio%3d128000.norewind.m3u8,HTTP 410
+built-in,import-supplied-bbc-radio-cumbria-fm,BBC Radio Cumbria (FM),http://as-hls-uk-live.akamaized.net/pool_904/live/uk/bbc_radio_cumbria/bbc_radio_cumbria.isml/bbc_radio_cumbria-audio%3d128000.norewind.m3u8,HTTP 410
+built-in,import-supplied-bbc-radio-lancashire,BBC Radio Lancashire,http://as-hls-uk-live.akamaized.net/pool_904/live/uk/bbc_radio_lancashire/bbc_radio_lancashire.isml/bbc_radio_lancashire-audio%3d128000.norewind.m3u8,HTTP 410
+built-in,import-supplied-bbc-radio-london-fm,BBC Radio London (FM),http://as-hls-uk-live.akamaized.net/pool_904/live/uk/bbc_london/bbc_london.isml/bbc_london-audio%3d128000.norewind.m3u8,HTTP 410
+built-in,import-supplied-bbc-radio-manchester-dab,BBC Radio Manchester (DAB),http://as-hls-uk-live.akamaized.net/pool_904/live/uk/bbc_radio_manchester/bbc_radio_manchester.isml/bbc_radio_manchester-audio%3d128000.norewind.m3u8,HTTP 410
+built-in,import-supplied-forth-2,Forth 2,http://edge-bauerall-01-gos2.sharp-stream.com/forth2.mp3,URLError
+built-in,import-supplied-talksport-uk,talkSPORT (UK),http://radio.talksport.com/stream-mobile?ref=rf,HTTP 404
+built-in,import-supplied-talksport-2,talkSPORT 2,http://radio.talksport.com/stream2?ref=rf,HTTP 404
+built-in,import-supplied-clyde-2,Clyde 2,http://edge-bauerall-01-gos2.sharp-stream.com/clyde2.aac,URLError
+built-in,import-supplied-mfr-2,MFR 2,http://edge-bauerall-01-gos2.sharp-stream.com/mfram.aac,URLError
+built-in,import-supplied-northsound-2,Northsound 2,http://edge-bauerall-01-gos2.sharp-stream.com/northsound2.aac,URLError
+built-in,import-supplied-kumbakonam-city-fm,Kumbakonam City FM,https://stream-153.zeno.fm/rccfazrylepvv?zs=aqohoyfTQ-SJ3BsW-sM-x,HTTP 401
+built-in,import-supplied-my-90s-bengali,My 90s Bengali,https://stream.zeno.fm/mybangla,HTTP 404
+built-in,import-supplied-all-india-radio-air-marathi,All India Radio - AIR Marathi,https://stream.zeno.fm/air-marathi,HTTP 404
+built-in,import-supplied-vismaya-kerala-malayalam-radio,Vismaya Kerala Malayalam Radio,https://stream.zeno.fm/vismaya,HTTP 404
+built-in,import-supplied-malayalam-top-100,Malayalam Top 100,https://stream.zeno.fm/malayalam-top-100,HTTP 404
+built-in,import-supplied-namm-radio-india,Namm Radio India,https://stream.zeno.fm/namm-radio,HTTP 404
+built-in,import-supplied-power-fm-kannada,Power FM Kannada,https://stream.zeno.fm/power-fm-kannada,HTTP 404
+built-in,import-supplied-kashmir-online-radio,Kashmir Online Radio,https://stream.zeno.fm/kashmir-online-radio,HTTP 404
+built-in,import-supplied-my-arabesk-fm,My Arabesk FM,https://stream.zeno.fm/efstkoxf4botv,HTTP 404
+built-in,import-supplied-1more-french,1MORE French,http://stream.1more.fr/1more-french-128.mp3,HTTP 404
+built-in,import-supplied-50s-60s-retro-hits,50s 60s Retro Hits,https://stream.zeno.fm/pxzwykxbluitv,HTTP 404
+built-in,import-supplied-100-nu-disco-central-radio,100 Nu-Disco Central Radio,https://stream.zeno.fm/jqhhzffjynbuv,HTTP 404
+built-in,import-supplied-radio-mojdeh,Radio Mojdeh,http://ic2326.c1261.fastcast4u.com:8080/stream,URLError
+built-in,import-supplied-radio-bllaca,Radio BLLACA,https://stream.zeno.fm/0smrlmhdbxuuv,HTTP 404
+built-in,import-supplied-awr-indonesian-bahasa-indonesia,AWR Indonesian - Bahasa Indonesia,https://stream.zeno.fm/awr-indonesian,HTTP 404
+built-in,import-supplied-fat93-radio-thailand,FAT93 Radio Thailand,https://stream.zeno.fm/fat93-radio-thailand,HTTP 404
+built-in,import-supplied-greenhouse-citypop,Greenhouse CityPOP,https://stream.zeno.fm/nh2e3gcagc9uv,HTTP 404
+built-in,import-supplied-k-universe,k-Universe,http://manager11.streamradio.fr:2710/stream,URLError
+built-in,import-supplied-kbs-world,KBS World,https://akariko-bck1.sankuria.sbs/stream/jp/kbs_world/stream-output.m3u8?mode=hls,URLError
+built-in,import-supplied-kntv,KNTV,https://akariko-bck1.sankuria.sbs/stream/jp/kntv/stream-output.m3u8?mode=hls,URLError
+built-in,import-supplied-mnet,Mnet,https://akariko-bck1.sankuria.sbs/stream/jp/mnet/stream-output.m3u8?mode=hls,URLError
+built-in,import-supplied-2ac-australian-chinese-radio-mandarin,2AC Australian Chinese Radio Mandarin,https://s1.voscast.com:10557/stream,URLError
+built-in,import-supplied-nhk-world-radio-japanese,NHK World Radio Japanese,https://master.nhkworld.jp/nhkworld-radio/pl/playlist.m3u8,HTTP 403
+built-in,import-supplied-nhk-world-radio-korean,NHK World Radio Korean,https://master.nhkworld.jp/nhkworld-radio/kr/playlist.m3u8,HTTP 403
+built-in,import-supplied-air-fm-gold,AIR FM Gold,http://air.pc.cdn.bitgravity.com/air/live/pbaudio005/playlist.m3u8,HTTP 404
+built-in,import-supplied-air-tamil,AIR Tamil,http://airtamil-lh.akamaihd.net/i/airtamil_1@507817/master.m3u8,HTTP 400
+built-in,import-supplied-air-telugu,AIR Telugu,http://airtelugu-lh.akamaihd.net/i/airtelugu_1@507818/master.m3u8,HTTP 400
